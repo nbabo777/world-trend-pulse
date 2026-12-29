@@ -5,273 +5,550 @@
     "score": 92,
     "trends": [
       {
+        "word": "カリフォルニア",
+        "count": 50083,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 1,
+        "originalEng": "california",
+        "quality": "meaningful"
+      },
+      {
+        "word": "男",
+        "count": 47774,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 2,
+        "originalEng": "man",
+        "quality": "meaningful"
+      },
+      {
+        "word": "来る",
+        "count": 42258,
+        "cat": "social",
+        "trend": "down",
+        "rank": 3,
+        "originalEng": "coming",
+        "quality": "meaningful"
+      },
+      {
+        "word": "スペース",
+        "count": 38325,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 4,
+        "originalEng": "space",
+        "quality": "meaningful"
+      },
+      {
         "word": "キューバ",
-        "count": 50224,
+        "count": 35789,
         "cat": "econ",
         "trend": "down",
-        "rank": 1,
+        "rank": 5,
         "originalEng": "cuba",
         "quality": "meaningful"
       },
       {
-        "word": "切り札",
-        "count": 46694,
-        "cat": "social",
-        "trend": "down",
-        "rank": 2,
-        "originalEng": "trumps",
-        "quality": "meaningful"
-      },
-      {
         "word": "セキュリティ",
-        "count": 43947,
+        "count": 31653,
         "cat": "geo",
         "trend": "up",
-        "rank": 3,
+        "rank": 6,
         "originalEng": "security",
         "quality": "meaningful"
       },
       {
-        "word": "ホールド",
-        "count": 38157,
-        "cat": "social",
-        "trend": "down",
-        "rank": 4,
-        "originalEng": "hold",
-        "quality": "meaningful"
-      },
-      {
-        "word": "攻撃",
-        "count": 35036,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 5,
-        "originalEng": "attack",
-        "quality": "meaningful"
-      },
-      {
-        "word": "死んだ",
-        "count": 30627,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 6,
-        "originalEng": "dead",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ヒット",
-        "count": 27002,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 7,
-        "originalEng": "hits",
-        "quality": "meaningful"
-      },
-      {
-        "word": "場合",
-        "count": 22051,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 8,
-        "originalEng": "case",
-        "quality": "ambiguous"
-      },
-      {
-        "word": "ストライク",
-        "count": 18285,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 9,
-        "originalEng": "strike",
-        "quality": "meaningful"
-      },
-      {
-        "word": "専門家",
-        "count": 15083,
-        "cat": "social",
-        "trend": "down",
-        "rank": 10,
-        "originalEng": "experts",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ドル",
-        "count": 10982,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 11,
-        "originalEng": "dollar",
-        "quality": "meaningful"
-      },
-      {
-        "word": "先へ",
-        "count": 6572,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 12,
-        "originalEng": "ahead",
-        "quality": "meaningful"
-      },
-      {
-        "word": "週",
-        "count": 2248,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 13,
-        "originalEng": "week",
-        "quality": "meaningful"
-      },
-      {
-        "word": "小屋",
-        "count": -215,
-        "cat": "social",
-        "trend": "down",
-        "rank": 14,
-        "originalEng": "sheds",
-        "quality": "meaningful"
-      },
-      {
-        "word": "打ち上げ",
-        "count": -4282,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 15,
-        "originalEng": "launch",
-        "quality": "meaningful"
-      },
-      {
-        "word": "アドレス",
-        "count": -8695,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 16,
-        "originalEng": "addresses",
-        "quality": "meaningful"
-      },
-      {
-        "word": "4",
-        "count": -13287,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 17,
-        "originalEng": "four",
-        "quality": "meaningful"
-      },
-      {
-        "word": "損失",
-        "count": -17433,
-        "cat": "social",
-        "trend": "down",
-        "rank": 18,
-        "originalEng": "loss",
-        "quality": "meaningful"
-      },
-      {
-        "word": "大きい",
-        "count": -21930,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 19,
-        "originalEng": "big",
-        "quality": "meaningful"
-      },
-      {
         "word": "評議会",
-        "count": -25589,
+        "count": 26936,
         "cat": "econ",
         "trend": "down",
-        "rank": 20,
+        "rank": 7,
         "originalEng": "council",
         "quality": "meaningful"
       },
       {
-        "word": "緊急",
-        "count": -28012,
+        "word": "嵐",
+        "count": 22973,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 8,
+        "originalEng": "storms",
+        "quality": "meaningful"
+      },
+      {
+        "word": "トランプ",
+        "count": 19012,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 9,
+        "originalEng": "trump",
+        "quality": "meaningful"
+      },
+      {
+        "word": "チョウ",
+        "count": 15864,
         "cat": "econ",
         "trend": "down",
-        "rank": 21,
-        "originalEng": "emergency",
+        "rank": 10,
+        "originalEng": "chow",
         "quality": "meaningful"
       },
       {
-        "word": "会議",
-        "count": -32481,
+        "word": "システム",
+        "count": 10403,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 11,
+        "originalEng": "system",
+        "quality": "meaningful"
+      },
+      {
+        "word": "iphone",
+        "count": 6659,
         "cat": "social",
         "trend": "down",
-        "rank": 22,
-        "originalEng": "meeting",
+        "rank": 12,
+        "originalEng": "iphone",
         "quality": "meaningful"
       },
       {
-        "word": "いくつか",
-        "count": -37698,
+        "word": "週",
+        "count": 3327,
+        "cat": "social",
+        "trend": "down",
+        "rank": 13,
+        "originalEng": "weeks",
+        "quality": "meaningful"
+      },
+      {
+        "word": "NFL",
+        "count": -1828,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 14,
+        "originalEng": "nfl",
+        "quality": "meaningful"
+      },
+      {
+        "word": "トップ",
+        "count": -5356,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 15,
+        "originalEng": "top",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "テスト",
+        "count": -8283,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 16,
+        "originalEng": "test",
+        "quality": "meaningful"
+      },
+      {
+        "word": "脳",
+        "count": -12343,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 17,
+        "originalEng": "brain",
+        "quality": "meaningful"
+      },
+      {
+        "word": "麻疹",
+        "count": -16434,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 18,
+        "originalEng": "measles",
+        "quality": "meaningful"
+      },
+      {
+        "word": "更新情報",
+        "count": -20378,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 19,
+        "originalEng": "updates",
+        "quality": "meaningful"
+      },
+      {
+        "word": "顔",
+        "count": -25598,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 20,
+        "originalEng": "faces",
+        "quality": "meaningful"
+      },
+      {
+        "word": "批判",
+        "count": -28962,
+        "cat": "social",
+        "trend": "down",
+        "rank": 21,
+        "originalEng": "criticism",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ストライク",
+        "count": -33756,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 22,
+        "originalEng": "strike",
+        "quality": "meaningful"
+      },
+      {
+        "word": "takes",
+        "count": -37116,
         "cat": "geo",
         "trend": "up",
         "rank": 23,
-        "originalEng": "several",
-        "quality": "meaningful"
+        "originalEng": "takes",
+        "quality": "ambiguous"
       },
       {
-        "word": "強力",
-        "count": -41954,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 24,
-        "originalEng": "powerful",
-        "quality": "meaningful"
-      },
-      {
-        "word": "嵐",
-        "count": -44915,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 25,
-        "originalEng": "storm",
-        "quality": "meaningful"
-      },
-      {
-        "word": "東",
-        "count": -48255,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 26,
-        "originalEng": "east",
-        "quality": "meaningful"
-      },
-      {
-        "word": "海岸",
-        "count": -53868,
+        "word": "かかりますアクション",
+        "count": -41449,
         "cat": "tech",
         "trend": "up",
-        "rank": 27,
-        "originalEng": "coast",
+        "rank": 24,
+        "originalEng": "action",
         "quality": "meaningful"
       },
       {
-        "word": "雨",
-        "count": -56046,
-        "cat": "geo",
+        "word": "足",
+        "count": -45488,
+        "cat": "tech",
         "trend": "up",
-        "rank": 28,
-        "originalEng": "rain",
+        "rank": 25,
+        "originalEng": "feet",
         "quality": "meaningful"
       },
       {
         "word": "雪",
-        "count": -61311,
+        "count": -49592,
         "cat": "social",
         "trend": "down",
-        "rank": 29,
+        "rank": 26,
         "originalEng": "snow",
         "quality": "meaningful"
       },
       {
-        "word": "女性",
-        "count": -65250,
+        "word": "中括弧",
+        "count": -52283,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 27,
+        "originalEng": "braces",
+        "quality": "meaningful"
+      },
+      {
+        "word": "容赦ない",
+        "count": -57323,
+        "cat": "social",
+        "trend": "down",
+        "rank": 28,
+        "originalEng": "unrelenting",
+        "quality": "meaningful"
+      },
+      {
+        "word": "家",
+        "count": -61800,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 29,
+        "originalEng": "house",
+        "quality": "meaningful"
+      },
+      {
+        "word": "民主党",
+        "count": -65705,
+        "cat": "social",
+        "trend": "down",
+        "rank": 30,
+        "originalEng": "dems",
+        "quality": "meaningful"
+      }
+    ]
+  },
+  "JP": {
+    "name": "日本",
+    "flag": "🇯🇵",
+    "score": 78,
+    "trends": [
+      {
+        "word": "青森",
+        "count": 51236,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 1,
+        "originalEng": "aomori",
+        "quality": "meaningful"
+      },
+      {
+        "word": "都道府県",
+        "count": 46217,
+        "cat": "social",
+        "trend": "down",
+        "rank": 2,
+        "originalEng": "prefecture",
+        "quality": "meaningful"
+      },
+      {
+        "word": "スポーツ",
+        "count": 43439,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 3,
+        "originalEng": "sports",
+        "quality": "meaningful"
+      },
+      {
+        "word": "重い",
+        "count": 38558,
+        "cat": "social",
+        "trend": "down",
+        "rank": 4,
+        "originalEng": "heavy",
+        "quality": "meaningful"
+      },
+      {
+        "word": "落ちる",
+        "count": 34912,
+        "cat": "social",
+        "trend": "down",
+        "rank": 5,
+        "originalEng": "fall",
+        "quality": "meaningful"
+      },
+      {
+        "word": "続く",
+        "count": 31786,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 6,
+        "originalEng": "continues",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "壊れる",
+        "count": 26645,
+        "cat": "social",
+        "trend": "down",
+        "rank": 7,
+        "originalEng": "breaking",
+        "quality": "meaningful"
+      },
+      {
+        "word": "次へ",
+        "count": 23758,
+        "cat": "social",
+        "trend": "down",
+        "rank": 8,
+        "originalEng": "next",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ショット",
+        "count": 19996,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 9,
+        "originalEng": "shot",
+        "quality": "meaningful"
+      },
+      {
+        "word": "プーチン",
+        "count": 15858,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 10,
+        "originalEng": "putin",
+        "quality": "meaningful"
+      },
+      {
+        "word": "見つかりました",
+        "count": 10038,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 11,
+        "originalEng": "found",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "死",
+        "count": 6198,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 12,
+        "originalEng": "death",
+        "quality": "meaningful"
+      },
+      {
+        "word": "社長",
+        "count": 3080,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 13,
+        "originalEng": "president",
+        "quality": "meaningful"
+      },
+      {
+        "word": "台湾",
+        "count": -1398,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 14,
+        "originalEng": "taiwan",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ロシア",
+        "count": -4368,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 15,
+        "originalEng": "russias",
+        "quality": "meaningful"
+      },
+      {
+        "word": "軍事",
+        "count": -9536,
+        "cat": "social",
+        "trend": "down",
+        "rank": 16,
+        "originalEng": "military",
+        "quality": "meaningful"
+      },
+      {
+        "word": "株式",
+        "count": -13632,
+        "cat": "social",
+        "trend": "down",
+        "rank": 17,
+        "originalEng": "stocks",
+        "quality": "meaningful"
+      },
+      {
+        "word": "探しています",
+        "count": -16423,
+        "cat": "social",
+        "trend": "down",
+        "rank": 18,
+        "originalEng": "looking",
+        "quality": "meaningful"
+      },
+      {
+        "word": "前へ",
+        "count": -20940,
+        "cat": "social",
+        "trend": "down",
+        "rank": 19,
+        "originalEng": "forward",
+        "quality": "meaningful"
+      },
+      {
+        "word": "コーチ",
+        "count": -24017,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 20,
+        "originalEng": "coach",
+        "quality": "meaningful"
+      },
+      {
+        "word": "高い",
+        "count": -28256,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 21,
+        "originalEng": "high",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "学校",
+        "count": -32861,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 22,
+        "originalEng": "school",
+        "quality": "meaningful"
+      },
+      {
+        "word": "サッカー",
+        "count": -36458,
+        "cat": "social",
+        "trend": "down",
+        "rank": 23,
+        "originalEng": "soccer",
+        "quality": "meaningful"
+      },
+      {
+        "word": "静岡",
+        "count": -41586,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 24,
+        "originalEng": "shizuoka",
+        "quality": "meaningful"
+      },
+      {
+        "word": "タイトル",
+        "count": -44008,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 25,
+        "originalEng": "title",
+        "quality": "meaningful"
+      },
+      {
+        "word": "一致",
+        "count": -49950,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 26,
+        "originalEng": "match",
+        "quality": "meaningful"
+      },
+      {
+        "word": "外国人",
+        "count": -53017,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 27,
+        "originalEng": "foreign",
+        "quality": "meaningful"
+      },
+      {
+        "word": "大臣",
+        "count": -56309,
+        "cat": "social",
+        "trend": "down",
+        "rank": 28,
+        "originalEng": "minister",
+        "quality": "meaningful"
+      },
+      {
+        "word": "茂木",
+        "count": -60583,
+        "cat": "social",
+        "trend": "down",
+        "rank": 29,
+        "originalEng": "motegi",
+        "quality": "meaningful"
+      },
+      {
+        "word": "重要",
+        "count": -64616,
         "cat": "tech",
         "trend": "up",
         "rank": 30,
-        "originalEng": "woman",
+        "originalEng": "important",
         "quality": "meaningful"
       }
     ]
@@ -283,7 +560,7 @@
     "trends": [
       {
         "word": "攻撃",
-        "count": 51156,
+        "count": 50653,
         "cat": "geo",
         "trend": "up",
         "rank": 1,
@@ -291,264 +568,264 @@
         "quality": "meaningful"
       },
       {
-        "word": "キューバ",
-        "count": 47303,
-        "cat": "econ",
-        "trend": "down",
+        "word": "3つ",
+        "count": 46577,
+        "cat": "tech",
+        "trend": "up",
         "rank": 2,
-        "originalEng": "cuba",
-        "quality": "meaningful"
+        "originalEng": "three",
+        "quality": "ambiguous"
       },
       {
-        "word": "トランプ",
-        "count": 42449,
+        "word": "最後",
+        "count": 42336,
         "cat": "tech",
         "trend": "up",
         "rank": 3,
-        "originalEng": "trump",
+        "originalEng": "last",
         "quality": "meaningful"
       },
       {
-        "word": "戻る",
-        "count": 39809,
-        "cat": "geo",
+        "word": "心",
+        "count": 39169,
+        "cat": "tech",
         "trend": "up",
         "rank": 4,
-        "originalEng": "return",
+        "originalEng": "heart",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ホーム",
+        "count": 35639,
+        "cat": "social",
+        "trend": "down",
+        "rank": 5,
+        "originalEng": "home",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "クリスマス",
+        "count": 31728,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 6,
+        "originalEng": "christmas",
+        "quality": "meaningful"
+      },
+      {
+        "word": "女性",
+        "count": 27566,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 7,
+        "originalEng": "woman",
+        "quality": "meaningful"
+      },
+      {
+        "word": "真剣に",
+        "count": 23337,
+        "cat": "social",
+        "trend": "down",
+        "rank": 8,
+        "originalEng": "seriously",
+        "quality": "meaningful"
+      },
+      {
+        "word": "訪問",
+        "count": 19696,
+        "cat": "social",
+        "trend": "down",
+        "rank": 9,
+        "originalEng": "visiting",
         "quality": "meaningful"
       },
       {
         "word": "チョウ",
-        "count": 34976,
+        "count": 14802,
         "cat": "econ",
         "trend": "down",
-        "rank": 5,
+        "rank": 10,
         "originalEng": "chow",
         "quality": "meaningful"
       },
       {
-        "word": "男",
-        "count": 30812,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 6,
-        "originalEng": "man",
-        "quality": "meaningful"
-      },
-      {
-        "word": "南",
-        "count": 27149,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 7,
-        "originalEng": "south",
-        "quality": "meaningful"
-      },
-      {
-        "word": "拒否します",
-        "count": 23834,
+        "word": "オフ",
+        "count": 10454,
         "cat": "social",
         "trend": "down",
-        "rank": 8,
-        "originalEng": "refuses",
-        "quality": "meaningful"
-      },
-      {
-        "word": "仕事",
-        "count": 18858,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 9,
-        "originalEng": "jobs",
-        "quality": "meaningful"
-      },
-      {
-        "word": "先へ",
-        "count": 15839,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 10,
-        "originalEng": "ahead",
-        "quality": "meaningful"
-      },
-      {
-        "word": "銀河",
-        "count": 11473,
-        "cat": "geo",
-        "trend": "up",
         "rank": 11,
-        "originalEng": "galaxy",
+        "originalEng": "off",
         "quality": "meaningful"
       },
       {
-        "word": "見てください",
-        "count": 7914,
+        "word": "クリス",
+        "count": 6982,
         "cat": "social",
         "trend": "down",
         "rank": 12,
-        "originalEng": "look",
-        "quality": "ambiguous"
-      },
-      {
-        "word": "観光客",
-        "count": 3649,
-        "cat": "social",
-        "trend": "down",
-        "rank": 13,
-        "originalEng": "tourists",
+        "originalEng": "chris",
         "quality": "meaningful"
       },
       {
-        "word": "ハリー",
-        "count": -1697,
+        "word": "チーム",
+        "count": 3691,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 13,
+        "originalEng": "team",
+        "quality": "meaningful"
+      },
+      {
+        "word": "警告",
+        "count": -1901,
         "cat": "geo",
         "trend": "up",
         "rank": 14,
-        "originalEng": "harry",
+        "originalEng": "warning",
         "quality": "meaningful"
       },
       {
-        "word": "陶芸家",
-        "count": -4276,
-        "cat": "geo",
+        "word": "基本的な",
+        "count": -4144,
+        "cat": "tech",
         "trend": "up",
         "rank": 15,
-        "originalEng": "potter",
+        "originalEng": "basic",
         "quality": "meaningful"
       },
       {
-        "word": "できません",
-        "count": -8305,
-        "cat": "geo",
+        "word": "かわいい",
+        "count": -9013,
+        "cat": "tech",
         "trend": "up",
         "rank": 16,
-        "originalEng": "cant",
+        "originalEng": "pretty",
         "quality": "meaningful"
       },
       {
-        "word": "サポート",
-        "count": -13915,
-        "cat": "econ",
+        "word": "古い",
+        "count": -13929,
+        "cat": "social",
         "trend": "down",
         "rank": 17,
-        "originalEng": "support",
+        "originalEng": "old",
         "quality": "meaningful"
       },
       {
-        "word": "脅す",
-        "count": -17823,
+        "word": "画像",
+        "count": -16776,
         "cat": "geo",
         "trend": "up",
         "rank": 18,
-        "originalEng": "threatens",
+        "originalEng": "images",
         "quality": "meaningful"
       },
       {
-        "word": "ストライク",
-        "count": -21796,
-        "cat": "social",
-        "trend": "down",
+        "word": "疑惑",
+        "count": -21658,
+        "cat": "tech",
+        "trend": "up",
         "rank": 19,
-        "originalEng": "strikes",
+        "originalEng": "alleged",
         "quality": "meaningful"
       },
       {
-        "word": "小さい",
-        "count": -24584,
-        "cat": "social",
+        "word": "キューバ",
+        "count": -25308,
+        "cat": "econ",
         "trend": "down",
         "rank": 20,
-        "originalEng": "small",
+        "originalEng": "cuban",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ドローン",
+        "count": -29966,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 21,
+        "originalEng": "drones",
+        "quality": "meaningful"
+      },
+      {
+        "word": "離れる",
+        "count": -33500,
+        "cat": "social",
+        "trend": "down",
+        "rank": 22,
+        "originalEng": "leave",
         "quality": "ambiguous"
       },
       {
-        "word": "ボート",
-        "count": -29044,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 21,
-        "originalEng": "boat",
-        "quality": "meaningful"
-      },
-      {
-        "word": "到着",
-        "count": -33245,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 22,
-        "originalEng": "arrivals",
-        "quality": "meaningful"
-      },
-      {
-        "word": "落ちた",
-        "count": -36219,
+        "word": "専門家",
+        "count": -37179,
         "cat": "social",
         "trend": "down",
         "rank": 23,
-        "originalEng": "fell",
+        "originalEng": "experts",
         "quality": "meaningful"
       },
       {
-        "word": "プーチン",
-        "count": -41309,
-        "cat": "geo",
+        "word": "懐疑的です",
+        "count": -41417,
+        "cat": "tech",
         "trend": "up",
         "rank": 24,
-        "originalEng": "putin",
+        "originalEng": "sceptical",
         "quality": "meaningful"
       },
       {
-        "word": "認める",
-        "count": -44423,
+        "word": "脅威",
+        "count": -44004,
         "cat": "tech",
         "trend": "up",
         "rank": 25,
-        "originalEng": "admits",
+        "originalEng": "threat",
         "quality": "meaningful"
       },
       {
-        "word": "ミサイル",
-        "count": -48361,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 26,
-        "originalEng": "missile",
-        "quality": "meaningful"
-      },
-      {
-        "word": "フィンランド語",
-        "count": -53092,
+        "word": "トリビュート",
+        "count": -49522,
         "cat": "econ",
         "trend": "down",
+        "rank": 26,
+        "originalEng": "tribute",
+        "quality": "meaningful"
+      },
+      {
+        "word": "お父さん",
+        "count": -52963,
+        "cat": "social",
+        "trend": "down",
         "rank": 27,
-        "originalEng": "finnish",
+        "originalEng": "dad",
         "quality": "meaningful"
       },
       {
-        "word": "空域",
-        "count": -56106,
-        "cat": "geo",
-        "trend": "up",
+        "word": "刺されました",
+        "count": -57626,
+        "cat": "econ",
+        "trend": "down",
         "rank": 28,
-        "originalEng": "airspace",
+        "originalEng": "stabbed",
         "quality": "meaningful"
       },
       {
-        "word": "ロシア語",
-        "count": -60657,
+        "word": "外",
+        "count": -60782,
         "cat": "social",
         "trend": "down",
         "rank": 29,
-        "originalEng": "russian",
+        "originalEng": "outside",
         "quality": "meaningful"
       },
       {
-        "word": "寒い",
-        "count": -65457,
+        "word": "雪",
+        "count": -64474,
         "cat": "social",
         "trend": "down",
         "rank": 30,
-        "originalEng": "colder",
+        "originalEng": "snow",
         "quality": "meaningful"
       }
     ]
@@ -559,274 +836,274 @@
     "score": 67,
     "trends": [
       {
-        "word": "防御",
-        "count": 50400,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 1,
-        "originalEng": "defense",
-        "quality": "meaningful"
-      },
-      {
-        "word": "欲しい",
-        "count": 47700,
-        "cat": "social",
-        "trend": "down",
-        "rank": 2,
-        "originalEng": "wants",
-        "quality": "ambiguous"
-      },
-      {
-        "word": "花火",
-        "count": 42810,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 3,
-        "originalEng": "fireworks",
-        "quality": "meaningful"
-      },
-      {
-        "word": "アメリカ",
-        "count": 38783,
-        "cat": "social",
-        "trend": "down",
-        "rank": 4,
-        "originalEng": "usa",
-        "quality": "meaningful"
-      },
-      {
-        "word": "レバークーゼン",
-        "count": 34945,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 5,
-        "originalEng": "leverkusen",
-        "quality": "meaningful"
-      },
-      {
-        "word": "トランプ",
-        "count": 31796,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 6,
-        "originalEng": "trump",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ドローン",
-        "count": 27605,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 7,
-        "originalEng": "drone",
-        "quality": "meaningful"
-      },
-      {
-        "word": "フィンランド",
-        "count": 23228,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 8,
-        "originalEng": "finland",
-        "quality": "meaningful"
-      },
-      {
-        "word": "それは",
-        "count": 19844,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 9,
-        "originalEng": "thats",
-        "quality": "meaningful"
-      },
-      {
-        "word": "サポート",
-        "count": 14489,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 10,
-        "originalEng": "support",
-        "quality": "meaningful"
-      },
-      {
-        "word": "燃料",
-        "count": 10731,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 11,
-        "originalEng": "fuel",
-        "quality": "meaningful"
-      },
-      {
-        "word": "反対",
-        "count": 6261,
-        "cat": "social",
-        "trend": "down",
-        "rank": 12,
-        "originalEng": "against",
-        "quality": "ambiguous"
-      },
-      {
         "word": "キューバ",
-        "count": 2929,
+        "count": 50661,
         "cat": "econ",
         "trend": "down",
-        "rank": 13,
+        "rank": 1,
         "originalEng": "cuba",
         "quality": "meaningful"
       },
       {
-        "word": "チョウ",
-        "count": -718,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 14,
-        "originalEng": "chow",
-        "quality": "meaningful"
-      },
-      {
-        "word": "最大",
-        "count": -4324,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 15,
-        "originalEng": "max",
-        "quality": "meaningful"
-      },
-      {
-        "word": "高価です",
-        "count": -8575,
-        "cat": "social",
-        "trend": "down",
-        "rank": 16,
-        "originalEng": "expensive",
-        "quality": "meaningful"
-      },
-      {
         "word": "4",
-        "count": -13673,
+        "count": 46754,
         "cat": "tech",
         "trend": "up",
-        "rank": 17,
+        "rank": 2,
         "originalEng": "four",
         "quality": "meaningful"
       },
       {
-        "word": "丘",
-        "count": -16370,
+        "word": "歳",
+        "count": 43297,
         "cat": "tech",
         "trend": "up",
-        "rank": 18,
-        "originalEng": "hills",
+        "rank": 3,
+        "originalEng": "yearold",
         "quality": "meaningful"
       },
       {
-        "word": "トーナメント",
-        "count": -20868,
+        "word": "攻撃",
+        "count": 38456,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 4,
+        "originalEng": "attack",
+        "quality": "meaningful"
+      },
+      {
+        "word": "給油中",
+        "count": 34277,
         "cat": "social",
         "trend": "down",
-        "rank": 19,
-        "originalEng": "tournament",
+        "rank": 5,
+        "originalEng": "refueling",
+        "quality": "meaningful"
+      },
+      {
+        "word": "イブ",
+        "count": 31911,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 6,
+        "originalEng": "eve",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ユーロ",
+        "count": 26174,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 7,
+        "originalEng": "euros",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ロシア語",
+        "count": 23102,
+        "cat": "social",
+        "trend": "down",
+        "rank": 8,
+        "originalEng": "russian",
+        "quality": "meaningful"
+      },
+      {
+        "word": "欲しい",
+        "count": 18286,
+        "cat": "social",
+        "trend": "down",
+        "rank": 9,
+        "originalEng": "wants",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "リーダー",
+        "count": 15879,
+        "cat": "social",
+        "trend": "down",
+        "rank": 10,
+        "originalEng": "leader",
+        "quality": "meaningful"
+      },
+      {
+        "word": "トランプ",
+        "count": 11349,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 11,
+        "originalEng": "trump",
+        "quality": "meaningful"
+      },
+      {
+        "word": "グーグル",
+        "count": 6922,
+        "cat": "social",
+        "trend": "down",
+        "rank": 12,
+        "originalEng": "google",
+        "quality": "meaningful"
+      },
+      {
+        "word": "今日",
+        "count": 2166,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 13,
+        "originalEng": "today",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ダーツ",
+        "count": -1976,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 14,
+        "originalEng": "darts",
         "quality": "meaningful"
       },
       {
         "word": "カップ",
-        "count": -25950,
+        "count": -5232,
         "cat": "tech",
         "trend": "up",
-        "rank": 20,
+        "rank": 15,
         "originalEng": "cup",
         "quality": "meaningful"
       },
       {
-        "word": "6",
-        "count": -29715,
-        "cat": "tech",
+        "word": "死んだ",
+        "count": -8754,
+        "cat": "geo",
         "trend": "up",
-        "rank": 21,
-        "originalEng": "six",
-        "quality": "meaningful"
-      },
-      {
-        "word": "欠落しています",
-        "count": -32362,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 22,
-        "originalEng": "missing",
+        "rank": 16,
+        "originalEng": "dead",
         "quality": "meaningful"
       },
       {
         "word": "家",
-        "count": -36693,
+        "count": -12880,
         "cat": "geo",
         "trend": "up",
-        "rank": 23,
+        "rank": 17,
         "originalEng": "house",
         "quality": "meaningful"
       },
       {
         "word": "崩壊",
-        "count": -40132,
+        "count": -16650,
         "cat": "social",
         "trend": "down",
-        "rank": 24,
+        "rank": 18,
         "originalEng": "collapse",
         "quality": "meaningful"
       },
       {
-        "word": "民主党",
-        "count": -45122,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 25,
-        "originalEng": "democrats",
-        "quality": "meaningful"
-      },
-      {
-        "word": "召喚",
-        "count": -48372,
-        "cat": "social",
-        "trend": "down",
-        "rank": 26,
-        "originalEng": "summon",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ルビオ",
-        "count": -52729,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 27,
-        "originalEng": "rubio",
-        "quality": "meaningful"
-      },
-      {
-        "word": "委員会",
-        "count": -56445,
-        "cat": "social",
-        "trend": "down",
-        "rank": 28,
-        "originalEng": "committee",
-        "quality": "meaningful"
-      },
-      {
-        "word": "議会",
-        "count": -61981,
+        "word": "レバークーゼン",
+        "count": -20229,
         "cat": "geo",
         "trend": "up",
-        "rank": 29,
-        "originalEng": "congress",
+        "rank": 19,
+        "originalEng": "leverkusen",
         "quality": "meaningful"
       },
       {
-        "word": "停止",
-        "count": -65503,
+        "word": "捜査官",
+        "count": -25096,
         "cat": "tech",
         "trend": "up",
-        "rank": 30,
-        "originalEng": "stop",
+        "rank": 20,
+        "originalEng": "investigators",
+        "quality": "meaningful"
+      },
+      {
+        "word": "容疑者",
+        "count": -28610,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 21,
+        "originalEng": "suspect",
+        "quality": "meaningful"
+      },
+      {
+        "word": "関係",
+        "count": -32565,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 22,
+        "originalEng": "relationship",
+        "quality": "meaningful"
+      },
+      {
+        "word": "居住者",
+        "count": -36963,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 23,
+        "originalEng": "resident",
+        "quality": "meaningful"
+      },
+      {
+        "word": "疑惑",
+        "count": -41457,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 24,
+        "originalEng": "suspicion",
+        "quality": "meaningful"
+      },
+      {
+        "word": "brings",
+        "count": -44869,
+        "cat": "social",
+        "trend": "down",
+        "rank": 25,
+        "originalEng": "brings",
         "quality": "ambiguous"
+      },
+      {
+        "word": "をもたらします鋭い",
+        "count": -48677,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 26,
+        "originalEng": "sharp",
+        "quality": "meaningful"
+      },
+      {
+        "word": "批判",
+        "count": -52098,
+        "cat": "social",
+        "trend": "down",
+        "rank": 27,
+        "originalEng": "criticism",
+        "quality": "meaningful"
+      },
+      {
+        "word": "セキュリティ",
+        "count": -56877,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 28,
+        "originalEng": "security",
+        "quality": "meaningful"
+      },
+      {
+        "word": "評議会",
+        "count": -60639,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 29,
+        "originalEng": "council",
+        "quality": "meaningful"
+      },
+      {
+        "word": "割引",
+        "count": -65453,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 30,
+        "originalEng": "discount",
+        "quality": "meaningful"
       }
     ]
   },
@@ -836,35 +1113,35 @@
     "score": 82,
     "trends": [
       {
-        "word": "攻撃",
-        "count": 50401,
-        "cat": "geo",
+        "word": "トランプ",
+        "count": 50442,
+        "cat": "tech",
         "trend": "up",
         "rank": 1,
-        "originalEng": "attack",
+        "originalEng": "trump",
+        "quality": "meaningful"
+      },
+      {
+        "word": "インド人",
+        "count": 46460,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 2,
+        "originalEng": "indian",
         "quality": "meaningful"
       },
       {
         "word": "キューバ",
-        "count": 46798,
+        "count": 42121,
         "cat": "econ",
         "trend": "down",
-        "rank": 2,
+        "rank": 3,
         "originalEng": "cuba",
         "quality": "meaningful"
       },
       {
-        "word": "スラム",
-        "count": 43055,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 3,
-        "originalEng": "slams",
-        "quality": "meaningful"
-      },
-      {
         "word": "更新情報",
-        "count": 38770,
+        "count": 38969,
         "cat": "tech",
         "trend": "up",
         "rank": 4,
@@ -872,237 +1149,237 @@
         "quality": "meaningful"
       },
       {
-        "word": "トランプ",
-        "count": 34849,
+        "word": "トップ",
+        "count": 35453,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 5,
+        "originalEng": "top",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "立ち往生",
+        "count": 31446,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 6,
+        "originalEng": "stranded",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ボルスター",
+        "count": 26838,
         "cat": "tech",
         "trend": "up",
-        "rank": 5,
-        "originalEng": "trump",
+        "rank": 7,
+        "originalEng": "bolsters",
+        "quality": "meaningful"
+      },
+      {
+        "word": "オフ",
+        "count": 22290,
+        "cat": "social",
+        "trend": "down",
+        "rank": 8,
+        "originalEng": "off",
+        "quality": "meaningful"
+      },
+      {
+        "word": "カシミール",
+        "count": 18234,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 9,
+        "originalEng": "kashmir",
         "quality": "meaningful"
       },
       {
         "word": "インド",
-        "count": 31341,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 6,
-        "originalEng": "indias",
-        "quality": "meaningful"
-      },
-      {
-        "word": "カーン",
-        "count": 27461,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 7,
-        "originalEng": "khans",
-        "quality": "meaningful"
-      },
-      {
-        "word": "促進します",
-        "count": 22701,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 8,
-        "originalEng": "facilitate",
-        "quality": "meaningful"
-      },
-      {
-        "word": "殺されました",
-        "count": 18677,
+        "count": 15582,
         "cat": "social",
-        "trend": "down",
-        "rank": 9,
-        "originalEng": "killed",
-        "quality": "meaningful"
-      },
-      {
-        "word": "12月",
-        "count": 15927,
-        "cat": "econ",
         "trend": "down",
         "rank": 10,
-        "originalEng": "december",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ルピー",
-        "count": 11910,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 11,
-        "originalEng": "rupee",
-        "quality": "meaningful"
-      },
-      {
-        "word": "プロ",
-        "count": 6141,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 12,
-        "originalEng": "pro",
-        "quality": "meaningful"
-      },
-      {
-        "word": "iphone",
-        "count": 3808,
-        "cat": "social",
-        "trend": "down",
-        "rank": 13,
-        "originalEng": "iphone",
-        "quality": "meaningful"
-      },
-      {
-        "word": "更新します",
-        "count": -346,
-        "cat": "social",
-        "trend": "down",
-        "rank": 14,
-        "originalEng": "update",
-        "quality": "meaningful"
-      },
-      {
-        "word": "速い",
-        "count": -5527,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 15,
-        "originalEng": "rapid",
-        "quality": "meaningful"
-      },
-      {
-        "word": "バングラデシュ",
-        "count": -9635,
-        "cat": "social",
-        "trend": "down",
-        "rank": 16,
-        "originalEng": "bangladesh",
-        "quality": "meaningful"
-      },
-      {
-        "word": "シェイク",
-        "count": -13673,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 17,
-        "originalEng": "sheikh",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ハシナス",
-        "count": -17953,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 18,
-        "originalEng": "hasinas",
-        "quality": "meaningful"
-      },
-      {
-        "word": "試してみます",
-        "count": -20682,
-        "cat": "social",
-        "trend": "down",
-        "rank": 19,
-        "originalEng": "attempt",
-        "quality": "meaningful"
-      },
-      {
-        "word": "戻る",
-        "count": -25955,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 20,
-        "originalEng": "return",
-        "quality": "meaningful"
-      },
-      {
-        "word": "更新します",
-        "count": -28688,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 21,
-        "originalEng": "renews",
-        "quality": "meaningful"
-      },
-      {
-        "word": "引き渡し",
-        "count": -32140,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 22,
-        "originalEng": "extradition",
-        "quality": "meaningful"
-      },
-      {
-        "word": "需要",
-        "count": -37589,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 23,
-        "originalEng": "demand",
-        "quality": "meaningful"
-      },
-      {
-        "word": "支払う",
-        "count": -40759,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 24,
-        "originalEng": "pay",
-        "quality": "meaningful"
-      },
-      {
-        "word": "何でも",
-        "count": -45947,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 25,
-        "originalEng": "anything",
-        "quality": "meaningful"
-      },
-      {
-        "word": "クリア",
-        "count": -49760,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 26,
-        "originalEng": "clear",
+        "originalEng": "india",
         "quality": "meaningful"
       },
       {
         "word": "道路",
-        "count": -52216,
+        "count": 11942,
         "cat": "geo",
         "trend": "up",
-        "rank": 27,
+        "rank": 11,
         "originalEng": "road",
         "quality": "meaningful"
       },
       {
-        "word": "お腹が空いた",
-        "count": -57510,
-        "cat": "social",
-        "trend": "down",
-        "rank": 28,
-        "originalEng": "hungry",
+        "word": "オイル",
+        "count": 6466,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 12,
+        "originalEng": "oil",
         "quality": "meaningful"
       },
       {
-        "word": "観光客",
-        "count": -60866,
+        "word": "価格",
+        "count": 2946,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 13,
+        "originalEng": "prices",
+        "quality": "meaningful"
+      },
+      {
+        "word": "議会",
+        "count": -244,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 14,
+        "originalEng": "parliament",
+        "quality": "meaningful"
+      },
+      {
+        "word": "範囲",
+        "count": -4835,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 15,
+        "originalEng": "range",
+        "quality": "meaningful"
+      },
+      {
+        "word": "求める",
+        "count": -8440,
+        "cat": "social",
+        "trend": "down",
+        "rank": 16,
+        "originalEng": "seeks",
+        "quality": "meaningful"
+      },
+      {
+        "word": "かもしれません",
+        "count": -13551,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 17,
+        "originalEng": "may",
+        "quality": "meaningful"
+      },
+      {
+        "word": "おそらく",
+        "count": -16047,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 18,
+        "originalEng": "likely",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "表示",
+        "count": -20304,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 19,
+        "originalEng": "display",
+        "quality": "meaningful"
+      },
+      {
+        "word": "サムスン",
+        "count": -24171,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 20,
+        "originalEng": "samsungs",
+        "quality": "meaningful"
+      },
+      {
+        "word": "王",
+        "count": -28378,
+        "cat": "social",
+        "trend": "down",
+        "rank": 21,
+        "originalEng": "king",
+        "quality": "meaningful"
+      },
+      {
+        "word": "世界中",
+        "count": -32764,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 22,
+        "originalEng": "worldwide",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ボックス",
+        "count": -37429,
+        "cat": "social",
+        "trend": "down",
+        "rank": 23,
+        "originalEng": "box",
+        "quality": "meaningful"
+      },
+      {
+        "word": "オフィス",
+        "count": -40316,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 24,
+        "originalEng": "office",
+        "quality": "meaningful"
+      },
+      {
+        "word": "最高の興行収入",
+        "count": -45292,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 25,
+        "originalEng": "highestgrossing",
+        "quality": "meaningful"
+      },
+      {
+        "word": "アベンジャーズ",
+        "count": -49400,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 26,
+        "originalEng": "avengers",
+        "quality": "meaningful"
+      },
+      {
+        "word": "本",
+        "count": -52901,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 27,
+        "originalEng": "book",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ブリッツ",
+        "count": -56952,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 28,
+        "originalEng": "blitz",
+        "quality": "meaningful"
+      },
+      {
+        "word": "リード",
+        "count": -61086,
         "cat": "social",
         "trend": "down",
         "rank": 29,
-        "originalEng": "tourists",
+        "originalEng": "leads",
         "quality": "meaningful"
       },
       {
-        "word": "立ち往生",
-        "count": -65801,
-        "cat": "econ",
+        "word": "バングラデシュ",
+        "count": -65849,
+        "cat": "social",
         "trend": "down",
         "rank": 30,
-        "originalEng": "stranded",
+        "originalEng": "bangladesh",
         "quality": "meaningful"
       }
     ]
@@ -1113,273 +1390,273 @@
     "score": 59,
     "trends": [
       {
-        "word": "運河",
-        "count": 51978,
-        "cat": "social",
+        "word": "団結",
+        "count": 51919,
+        "cat": "econ",
         "trend": "down",
         "rank": 1,
-        "originalEng": "canal",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ロシア語",
-        "count": 46993,
-        "cat": "social",
-        "trend": "down",
-        "rank": 2,
-        "originalEng": "russian",
-        "quality": "meaningful"
-      },
-      {
-        "word": "リナード",
-        "count": 43764,
-        "cat": "social",
-        "trend": "down",
-        "rank": 3,
-        "originalEng": "lisnard",
-        "quality": "meaningful"
-      },
-      {
-        "word": "家族",
-        "count": 39170,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 4,
-        "originalEng": "family",
-        "quality": "meaningful"
-      },
-      {
-        "word": "戦争",
-        "count": 34588,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 5,
-        "originalEng": "war",
-        "quality": "meaningful"
-      },
-      {
-        "word": "健康",
-        "count": 31843,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 6,
-        "originalEng": "health",
-        "quality": "meaningful"
-      },
-      {
-        "word": "シリーズ",
-        "count": 27105,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 7,
-        "originalEng": "series",
-        "quality": "meaningful"
-      },
-      {
-        "word": "スペース",
-        "count": 22940,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 8,
-        "originalEng": "space",
-        "quality": "meaningful"
-      },
-      {
-        "word": "映画",
-        "count": 19735,
-        "cat": "social",
-        "trend": "down",
-        "rank": 9,
-        "originalEng": "films",
-        "quality": "meaningful"
-      },
-      {
-        "word": "キューバ",
-        "count": 14793,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 10,
-        "originalEng": "cuba",
+        "originalEng": "united",
         "quality": "meaningful"
       },
       {
         "word": "状態",
-        "count": 10984,
+        "count": 46039,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 2,
+        "originalEng": "states",
+        "quality": "meaningful"
+      },
+      {
+        "word": "キューバ",
+        "count": 43471,
         "cat": "econ",
         "trend": "down",
-        "rank": 11,
-        "originalEng": "state",
+        "rank": 3,
+        "originalEng": "cuba",
         "quality": "meaningful"
       },
       {
-        "word": "社会",
-        "count": 6833,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 12,
-        "originalEng": "society",
-        "quality": "meaningful"
-      },
-      {
-        "word": "島",
-        "count": 3282,
-        "cat": "social",
-        "trend": "down",
-        "rank": 13,
-        "originalEng": "island",
-        "quality": "meaningful"
-      },
-      {
-        "word": "数十年",
-        "count": -478,
-        "cat": "social",
-        "trend": "down",
-        "rank": 14,
-        "originalEng": "decades",
-        "quality": "meaningful"
-      },
-      {
-        "word": "アメリカ人",
-        "count": -5053,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 15,
-        "originalEng": "american",
-        "quality": "meaningful"
-      },
-      {
-        "word": "封鎖",
-        "count": -8982,
-        "cat": "social",
-        "trend": "down",
-        "rank": 16,
-        "originalEng": "blockade",
-        "quality": "meaningful"
-      },
-      {
-        "word": "独裁政権",
-        "count": -13413,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 17,
-        "originalEng": "dictatorship",
-        "quality": "meaningful"
-      },
-      {
-        "word": "尋ねる",
-        "count": -16011,
+        "word": "become",
+        "count": 39361,
         "cat": "econ",
         "trend": "down",
-        "rank": 18,
-        "originalEng": "ask",
+        "rank": 4,
+        "originalEng": "become",
         "quality": "ambiguous"
       },
       {
-        "word": "質問",
-        "count": -20333,
+        "word": "になるすべて",
+        "count": 35008,
         "cat": "social",
         "trend": "down",
-        "rank": 19,
-        "originalEng": "questions",
+        "rank": 5,
+        "originalEng": "everything",
         "quality": "meaningful"
       },
       {
-        "word": "ジャーナリスト",
-        "count": -25313,
+        "word": "ブルトン語",
+        "count": 30334,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 6,
+        "originalEng": "breton",
+        "quality": "meaningful"
+      },
+      {
+        "word": "死",
+        "count": 26939,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 7,
+        "originalEng": "death",
+        "quality": "meaningful"
+      },
+      {
+        "word": "サイバー攻撃",
+        "count": 22819,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 8,
+        "originalEng": "cyberattack",
+        "quality": "meaningful"
+      },
+      {
+        "word": "肯定します",
+        "count": 18428,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 9,
+        "originalEng": "affirms",
+        "quality": "meaningful"
+      },
+      {
+        "word": "let",
+        "count": 14858,
         "cat": "social",
         "trend": "down",
+        "rank": 10,
+        "originalEng": "let",
+        "quality": "meaningful"
+      },
+      {
+        "word": "キューバ",
+        "count": 11422,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 11,
+        "originalEng": "cuban",
+        "quality": "meaningful"
+      },
+      {
+        "word": "しましょう兵士",
+        "count": 6004,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 12,
+        "originalEng": "soldiers",
+        "quality": "meaningful"
+      },
+      {
+        "word": "フーシ派",
+        "count": 2908,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 13,
+        "originalEng": "houthi",
+        "quality": "meaningful"
+      },
+      {
+        "word": "カリブ海",
+        "count": -702,
+        "cat": "social",
+        "trend": "down",
+        "rank": 14,
+        "originalEng": "caribbean",
+        "quality": "meaningful"
+      },
+      {
+        "word": "暗殺",
+        "count": -5579,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 15,
+        "originalEng": "assassination",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ジョセフ",
+        "count": -8712,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 16,
+        "originalEng": "joseph",
+        "quality": "meaningful"
+      },
+      {
+        "word": "メンコーニ",
+        "count": -12083,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 17,
+        "originalEng": "menconi",
+        "quality": "meaningful"
+      },
+      {
+        "word": "見てください",
+        "count": -16327,
+        "cat": "social",
+        "trend": "down",
+        "rank": 18,
+        "originalEng": "look",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "戻る",
+        "count": -20353,
+        "cat": "social",
+        "trend": "down",
+        "rank": 19,
+        "originalEng": "back",
+        "quality": "meaningful"
+      },
+      {
+        "word": "旅",
+        "count": -24525,
+        "cat": "geo",
+        "trend": "up",
         "rank": 20,
-        "originalEng": "journalist",
+        "originalEng": "journey",
+        "quality": "meaningful"
+      },
+      {
+        "word": "コルシカ島",
+        "count": -29112,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 21,
+        "originalEng": "corsican",
+        "quality": "meaningful"
+      },
+      {
+        "word": "山賊",
+        "count": -32711,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 22,
+        "originalEng": "banditry",
+        "quality": "meaningful"
+      },
+      {
+        "word": "アクロバット",
+        "count": -36782,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 23,
+        "originalEng": "acrobat",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ムルテトモーゼル",
+        "count": -40956,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 24,
+        "originalEng": "meurtheetmoselle",
         "quality": "meaningful"
       },
       {
         "word": "失踪",
-        "count": -28824,
+        "count": -44955,
         "cat": "tech",
         "trend": "up",
-        "rank": 21,
+        "rank": 25,
         "originalEng": "disappearance",
         "quality": "meaningful"
       },
       {
         "word": "喜び",
-        "count": -33706,
+        "count": -48398,
         "cat": "geo",
         "trend": "up",
-        "rank": 22,
+        "rank": 26,
         "originalEng": "joy",
         "quality": "meaningful"
       },
       {
         "word": "バレンティン",
-        "count": -37433,
+        "count": -53992,
         "cat": "econ",
         "trend": "down",
-        "rank": 23,
+        "rank": 27,
         "originalEng": "valentin",
         "quality": "meaningful"
       },
       {
-        "word": "父",
-        "count": -41722,
+        "word": "近く",
+        "count": -56763,
         "cat": "geo",
         "trend": "up",
-        "rank": 24,
-        "originalEng": "father",
+        "rank": 28,
+        "originalEng": "near",
         "quality": "meaningful"
       },
       {
-        "word": "話す",
-        "count": -45404,
+        "word": "ランビル",
+        "count": -61034,
         "cat": "social",
         "trend": "down",
-        "rank": 25,
-        "originalEng": "speaks",
+        "rank": 29,
+        "originalEng": "lunville",
         "quality": "meaningful"
       },
       {
-        "word": "発見",
-        "count": -49115,
+        "word": "計り知れない",
+        "count": -65650,
         "cat": "geo",
         "trend": "up",
-        "rank": 26,
-        "originalEng": "discovery",
-        "quality": "meaningful"
-      },
-      {
-        "word": "体",
-        "count": -53021,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 27,
-        "originalEng": "body",
-        "quality": "meaningful"
-      },
-      {
-        "word": "編集",
-        "count": -56483,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 28,
-        "originalEng": "editorial",
-        "quality": "meaningful"
-      },
-      {
-        "word": "チーム",
-        "count": -61983,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 29,
-        "originalEng": "teams",
-        "quality": "meaningful"
-      },
-      {
-        "word": "トリビュート",
-        "count": -65508,
-        "cat": "econ",
-        "trend": "down",
         "rank": 30,
-        "originalEng": "tribute",
+        "originalEng": "immense",
         "quality": "meaningful"
       }
     ]
@@ -1390,274 +1667,274 @@
     "score": 55,
     "trends": [
       {
-        "word": "攻撃",
-        "count": 51353,
+        "word": "オーストラリア",
+        "count": 51536,
         "cat": "geo",
         "trend": "up",
         "rank": 1,
-        "originalEng": "attack",
-        "quality": "meaningful"
-      },
-      {
-        "word": "トランプ",
-        "count": 46877,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 2,
-        "originalEng": "trump",
-        "quality": "meaningful"
-      },
-      {
-        "word": "脅す",
-        "count": 42054,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 3,
-        "originalEng": "threatens",
-        "quality": "meaningful"
-      },
-      {
-        "word": "キューバ",
-        "count": 38563,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 4,
-        "originalEng": "cuba",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ストライク",
-        "count": 35528,
-        "cat": "social",
-        "trend": "down",
-        "rank": 5,
-        "originalEng": "strikes",
-        "quality": "meaningful"
-      },
-      {
-        "word": "警察",
-        "count": 31370,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 6,
-        "originalEng": "police",
-        "quality": "meaningful"
-      },
-      {
-        "word": "オーストラリア",
-        "count": 27568,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 7,
         "originalEng": "australia",
         "quality": "meaningful"
       },
       {
-        "word": "ショック",
-        "count": 23182,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 8,
-        "originalEng": "shock",
+        "word": "クラッシュ",
+        "count": 46765,
+        "cat": "social",
+        "trend": "down",
+        "rank": 2,
+        "originalEng": "crash",
         "quality": "meaningful"
       },
       {
-        "word": "星",
-        "count": 18995,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 9,
-        "originalEng": "star",
-        "quality": "meaningful"
-      },
-      {
-        "word": "死んだ",
-        "count": 15533,
+        "word": "致命的",
+        "count": 42214,
         "cat": "geo",
         "trend": "up",
-        "rank": 10,
-        "originalEng": "dead",
+        "rank": 3,
+        "originalEng": "fatal",
         "quality": "meaningful"
       },
       {
-        "word": "asx",
-        "count": 11219,
+        "word": "ストライク",
+        "count": 38256,
+        "cat": "social",
+        "trend": "down",
+        "rank": 4,
+        "originalEng": "strikes",
+        "quality": "meaningful"
+      },
+      {
+        "word": "オーストラリア",
+        "count": 34613,
         "cat": "tech",
         "trend": "up",
-        "rank": 11,
-        "originalEng": "asx",
+        "rank": 5,
+        "originalEng": "australian",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ビーチ",
+        "count": 31949,
+        "cat": "social",
+        "trend": "down",
+        "rank": 6,
+        "originalEng": "beach",
         "quality": "meaningful"
       },
       {
         "word": "ライター",
-        "count": 6960,
+        "count": 27609,
         "cat": "econ",
         "trend": "down",
-        "rank": 12,
+        "rank": 7,
         "originalEng": "writer",
         "quality": "meaningful"
       },
       {
-        "word": "スティーブ",
-        "count": 2356,
+        "word": "use",
+        "count": 23646,
         "cat": "social",
         "trend": "down",
+        "rank": 8,
+        "originalEng": "use",
+        "quality": "meaningful"
+      },
+      {
+        "word": "を使用してください愛する人",
+        "count": 18392,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 9,
+        "originalEng": "beloved",
+        "quality": "meaningful"
+      },
+      {
+        "word": "キューバ",
+        "count": 14496,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 10,
+        "originalEng": "cuba",
+        "quality": "meaningful"
+      },
+      {
+        "word": "月",
+        "count": 11263,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 11,
+        "originalEng": "months",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ここです",
+        "count": 7103,
+        "cat": "social",
+        "trend": "down",
+        "rank": 12,
+        "originalEng": "heres",
+        "quality": "meaningful"
+      },
+      {
+        "word": "分割",
+        "count": 2044,
+        "cat": "tech",
+        "trend": "up",
         "rank": 13,
+        "originalEng": "split",
+        "quality": "meaningful"
+      },
+      {
+        "word": "スティーブ",
+        "count": -1022,
+        "cat": "social",
+        "trend": "down",
+        "rank": 14,
         "originalEng": "steve",
         "quality": "meaningful"
       },
       {
         "word": "スミス",
-        "count": -779,
+        "count": -4008,
         "cat": "social",
         "trend": "down",
-        "rank": 14,
+        "rank": 15,
         "originalEng": "smith",
         "quality": "meaningful"
       },
       {
-        "word": "ダウン",
-        "count": -5519,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 15,
-        "originalEng": "down",
-        "quality": "meaningful"
-      },
-      {
-        "word": "彼らは",
-        "count": -9042,
-        "cat": "geo",
-        "trend": "up",
+        "word": "壊れる",
+        "count": -8771,
+        "cat": "social",
+        "trend": "down",
         "rank": 16,
-        "originalEng": "theyll",
+        "originalEng": "breaking",
         "quality": "meaningful"
       },
       {
-        "word": "壊滅的",
-        "count": -13297,
+        "word": "車",
+        "count": -12228,
         "cat": "geo",
         "trend": "up",
         "rank": 17,
-        "originalEng": "crippling",
+        "originalEng": "car",
         "quality": "meaningful"
       },
       {
-        "word": "報復する",
-        "count": -16624,
+        "word": "火",
+        "count": -16477,
         "cat": "tech",
         "trend": "up",
         "rank": 18,
-        "originalEng": "retaliates",
+        "originalEng": "fire",
         "quality": "meaningful"
       },
       {
-        "word": "反対",
-        "count": -21627,
-        "cat": "social",
-        "trend": "down",
+        "word": "シドニー",
+        "count": -20948,
+        "cat": "geo",
+        "trend": "up",
         "rank": 19,
-        "originalEng": "against",
-        "quality": "ambiguous"
+        "originalEng": "sydney",
+        "quality": "meaningful"
       },
       {
-        "word": "責任",
-        "count": -24819,
+        "word": "港",
+        "count": -24302,
         "cat": "social",
         "trend": "down",
         "rank": 20,
-        "originalEng": "blame",
+        "originalEng": "harbour",
         "quality": "meaningful"
       },
       {
-        "word": "反社会的",
-        "count": -28598,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 21,
-        "originalEng": "antisocial",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ジェット",
-        "count": -32983,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 22,
-        "originalEng": "jet",
-        "quality": "meaningful"
-      },
-      {
-        "word": "スキー",
-        "count": -37263,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 23,
-        "originalEng": "ski",
-        "quality": "meaningful"
-      },
-      {
-        "word": "行動",
-        "count": -41396,
+        "word": "橋",
+        "count": -28407,
         "cat": "social",
         "trend": "down",
-        "rank": 24,
-        "originalEng": "behaviour",
+        "rank": 21,
+        "originalEng": "bridge",
         "quality": "meaningful"
       },
       {
-        "word": "死亡",
-        "count": -45372,
+        "word": "プロキュバ",
+        "count": -32027,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 22,
+        "originalEng": "procuba",
+        "quality": "meaningful"
+      },
+      {
+        "word": "集会",
+        "count": -37021,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 23,
+        "originalEng": "rallies",
+        "quality": "meaningful"
+      },
+      {
+        "word": "開催されました",
+        "count": -40863,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 24,
+        "originalEng": "held",
+        "quality": "meaningful"
+      },
+      {
+        "word": "across",
+        "count": -45578,
         "cat": "econ",
         "trend": "down",
         "rank": 25,
-        "originalEng": "deaths",
+        "originalEng": "across",
         "quality": "meaningful"
       },
       {
-        "word": "被害者",
-        "count": -49561,
-        "cat": "geo",
-        "trend": "up",
+        "word": "を越えて",
+        "count": -48472,
+        "cat": "econ",
+        "trend": "down",
         "rank": 26,
-        "originalEng": "victim",
+        "originalEng": "denounce",
         "quality": "meaningful"
       },
       {
-        "word": "思い出した",
-        "count": -52037,
-        "cat": "geo",
-        "trend": "up",
+        "word": "軍事",
+        "count": -53353,
+        "cat": "social",
+        "trend": "down",
         "rank": 27,
-        "originalEng": "remembered",
+        "originalEng": "military",
         "quality": "meaningful"
       },
       {
-        "word": "ブリスベン",
-        "count": -56110,
+        "word": "非難する",
+        "count": -57551,
         "cat": "geo",
         "trend": "up",
         "rank": 28,
-        "originalEng": "brisbane",
+        "originalEng": "southern",
         "quality": "meaningful"
       },
       {
-        "word": "著者",
-        "count": -61788,
-        "cat": "geo",
-        "trend": "up",
+        "word": "南部",
+        "count": -61537,
+        "cat": "social",
+        "trend": "down",
         "rank": 29,
-        "originalEng": "authors",
+        "originalEng": "warned",
         "quality": "meaningful"
       },
       {
-        "word": "仕事",
-        "count": -64202,
+        "word": "警告",
+        "count": -64466,
         "cat": "econ",
         "trend": "down",
         "rank": 30,
-        "originalEng": "work",
-        "quality": "ambiguous"
+        "originalEng": "catastrophic",
+        "quality": "meaningful"
       }
     ]
   },
@@ -1667,273 +1944,273 @@
     "score": 74,
     "trends": [
       {
-        "word": "パワー",
-        "count": 51080,
-        "cat": "econ",
+        "word": "壊滅的な",
+        "count": 51422,
+        "cat": "social",
         "trend": "down",
         "rank": 1,
+        "originalEng": "kim",
+        "quality": "meaningful"
+      },
+      {
+        "word": "キム",
+        "count": 46537,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 2,
         "originalEng": "power",
         "quality": "meaningful"
       },
       {
-        "word": "勝ちました",
-        "count": 47060,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 2,
-        "originalEng": "won",
-        "quality": "ambiguous"
-      },
-      {
-        "word": "政府",
-        "count": 43977,
+        "word": "パワー",
+        "count": 42696,
         "cat": "econ",
         "trend": "down",
         "rank": 3,
-        "originalEng": "government",
-        "quality": "meaningful"
-      },
-      {
-        "word": "リー",
-        "count": 39400,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 4,
-        "originalEng": "lee",
-        "quality": "meaningful"
-      },
-      {
-        "word": "全国",
-        "count": 35404,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 5,
-        "originalEng": "national",
-        "quality": "meaningful"
-      },
-      {
-        "word": "学生",
-        "count": 30799,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 6,
-        "originalEng": "students",
-        "quality": "meaningful"
-      },
-      {
-        "word": "バージョン",
-        "count": 26911,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 7,
-        "originalEng": "version",
-        "quality": "meaningful"
-      },
-      {
-        "word": "百万",
-        "count": 23067,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 8,
-        "originalEng": "million",
-        "quality": "meaningful"
-      },
-      {
-        "word": "税金",
-        "count": 18002,
-        "cat": "social",
-        "trend": "down",
-        "rank": 9,
-        "originalEng": "tax",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ベース",
-        "count": 15916,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 10,
-        "originalEng": "base",
-        "quality": "meaningful"
-      },
-      {
-        "word": "偽物",
-        "count": 11427,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 11,
-        "originalEng": "fake",
-        "quality": "meaningful"
-      },
-      {
-        "word": "事故",
-        "count": 6512,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 12,
-        "originalEng": "accident",
-        "quality": "meaningful"
-      },
-      {
-        "word": "応答",
-        "count": 2239,
-        "cat": "social",
-        "trend": "down",
-        "rank": 13,
-        "originalEng": "response",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ケア",
-        "count": -254,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 14,
-        "originalEng": "care",
-        "quality": "meaningful"
-      },
-      {
-        "word": "統合された",
-        "count": -4728,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 15,
-        "originalEng": "integrated",
-        "quality": "meaningful"
-      },
-      {
-        "word": "都市",
-        "count": -9574,
-        "cat": "social",
-        "trend": "down",
-        "rank": 16,
-        "originalEng": "city",
-        "quality": "ambiguous"
-      },
-      {
-        "word": "期限",
-        "count": -12656,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 17,
-        "originalEng": "due",
-        "quality": "meaningful"
-      },
-      {
-        "word": "韓国人",
-        "count": -17629,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 18,
-        "originalEng": "korean",
-        "quality": "meaningful"
-      },
-      {
-        "word": "半導体",
-        "count": -21155,
-        "cat": "social",
-        "trend": "down",
-        "rank": 19,
-        "originalEng": "semiconductor",
-        "quality": "meaningful"
-      },
-      {
-        "word": "映画",
-        "count": -25698,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 20,
-        "originalEng": "movies",
-        "quality": "meaningful"
-      },
-      {
-        "word": "論争",
-        "count": -29753,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 21,
-        "originalEng": "controversy",
-        "quality": "meaningful"
-      },
-      {
-        "word": "フットボール",
-        "count": -33377,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 22,
-        "originalEng": "football",
-        "quality": "meaningful"
-      },
-      {
-        "word": "光州",
-        "count": -36502,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 23,
-        "originalEng": "gwangju",
-        "quality": "meaningful"
-      },
-      {
-        "word": "早い",
-        "count": -41815,
-        "cat": "social",
-        "trend": "down",
-        "rank": 24,
-        "originalEng": "early",
-        "quality": "meaningful"
-      },
-      {
-        "word": "弾劾",
-        "count": -45308,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 25,
         "originalEng": "impeachment",
         "quality": "meaningful"
       },
       {
-        "word": "トライアル",
-        "count": -48057,
-        "cat": "tech",
+        "word": "弾劾",
+        "count": 39444,
+        "cat": "geo",
         "trend": "up",
-        "rank": 26,
-        "originalEng": "trial",
+        "rank": 4,
+        "originalEng": "cold",
         "quality": "meaningful"
       },
       {
-        "word": "虐待",
-        "count": -52133,
+        "word": "かかりますアクション",
+        "count": 34517,
         "cat": "tech",
         "trend": "up",
-        "rank": 27,
+        "rank": 5,
+        "originalEng": "action",
+        "quality": "meaningful"
+      },
+      {
+        "word": "寒い",
+        "count": 31369,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 6,
+        "originalEng": "party",
+        "quality": "meaningful"
+      },
+      {
+        "word": "台湾",
+        "count": 27185,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 7,
+        "originalEng": "taiwan",
+        "quality": "meaningful"
+      },
+      {
+        "word": "パーティー",
+        "count": 22770,
+        "cat": "social",
+        "trend": "down",
+        "rank": 8,
+        "originalEng": "china",
+        "quality": "meaningful"
+      },
+      {
+        "word": "中国",
+        "count": 19564,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 9,
+        "originalEng": "life",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "人生",
+        "count": 15949,
+        "cat": "social",
+        "trend": "down",
+        "rank": 10,
+        "originalEng": "tensions",
+        "quality": "meaningful"
+      },
+      {
+        "word": "キューバ",
+        "count": 10511,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 11,
+        "originalEng": "cuba",
+        "quality": "meaningful"
+      },
+      {
+        "word": "緊張",
+        "count": 7793,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 12,
+        "originalEng": "increase",
+        "quality": "meaningful"
+      },
+      {
+        "word": "増加します",
+        "count": 3396,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 13,
+        "originalEng": "international",
+        "quality": "meaningful"
+      },
+      {
+        "word": "インターナショナル",
+        "count": -1879,
+        "cat": "social",
+        "trend": "down",
+        "rank": 14,
+        "originalEng": "community",
+        "quality": "meaningful"
+      },
+      {
+        "word": "コミュニティ",
+        "count": -4697,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 15,
+        "originalEng": "calls",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "restraint",
+        "count": -9858,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 16,
+        "originalEng": "restraint",
+        "quality": "meaningful"
+      },
+      {
+        "word": "を呼び出します拘束",
+        "count": -13165,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 17,
+        "originalEng": "diplomatic",
+        "quality": "meaningful"
+      },
+      {
+        "word": "外交",
+        "count": -17828,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 18,
+        "originalEng": "solution",
+        "quality": "meaningful"
+      },
+      {
+        "word": "解決策",
+        "count": -20946,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 19,
         "originalEng": "abuse",
         "quality": "meaningful"
       },
       {
-        "word": "検察",
-        "count": -57179,
+        "word": "虐待",
+        "count": -24103,
         "cat": "tech",
         "trend": "up",
-        "rank": 28,
+        "rank": 20,
         "originalEng": "prosecutorial",
         "quality": "meaningful"
       },
       {
-        "word": "偏差",
-        "count": -60278,
+        "word": "検察",
+        "count": -29953,
         "cat": "econ",
         "trend": "down",
-        "rank": 29,
+        "rank": 21,
         "originalEng": "deviation",
         "quality": "meaningful"
       },
       {
-        "word": "司法",
-        "count": -64503,
+        "word": "偏差",
+        "count": -33287,
         "cat": "social",
         "trend": "down",
-        "rank": 30,
+        "rank": 22,
         "originalEng": "judicial",
+        "quality": "meaningful"
+      },
+      {
+        "word": "司法",
+        "count": -36053,
+        "cat": "social",
+        "trend": "down",
+        "rank": 23,
+        "originalEng": "beginning",
+        "quality": "meaningful"
+      },
+      {
+        "word": "トライアル",
+        "count": -41773,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 24,
+        "originalEng": "trial",
+        "quality": "meaningful"
+      },
+      {
+        "word": "叫ぶ",
+        "count": -45412,
+        "cat": "social",
+        "trend": "down",
+        "rank": 25,
+        "originalEng": "screaming",
+        "quality": "meaningful"
+      },
+      {
+        "word": "戦い",
+        "count": -49273,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 26,
+        "originalEng": "battle",
+        "quality": "meaningful"
+      },
+      {
+        "word": "最高",
+        "count": -53471,
+        "cat": "social",
+        "trend": "down",
+        "rank": 27,
+        "originalEng": "supreme",
+        "quality": "meaningful"
+      },
+      {
+        "word": "法廷",
+        "count": -56908,
+        "cat": "social",
+        "trend": "down",
+        "rank": 28,
+        "originalEng": "court",
+        "quality": "meaningful"
+      },
+      {
+        "word": "判事",
+        "count": -60685,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 29,
+        "originalEng": "justices",
+        "quality": "meaningful"
+      },
+      {
+        "word": "励まし",
+        "count": -65119,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 30,
+        "originalEng": "encouragement",
         "quality": "meaningful"
       }
     ]
@@ -1944,233 +2221,233 @@
     "score": 52,
     "trends": [
       {
-        "word": "千",
-        "count": 51054,
-        "cat": "tech",
-        "trend": "up",
+        "word": "see",
+        "count": 50747,
+        "cat": "social",
+        "trend": "down",
         "rank": 1,
-        "originalEng": "thousand",
-        "quality": "meaningful"
+        "originalEng": "see",
+        "quality": "ambiguous"
       },
       {
-        "word": "ブラジル",
-        "count": 46296,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 2,
-        "originalEng": "brazil",
-        "quality": "meaningful"
-      },
-      {
-        "word": "月",
-        "count": 43516,
+        "word": "を参照してください。政府",
+        "count": 47091,
         "cat": "econ",
+        "trend": "down",
+        "rank": 2,
+        "originalEng": "government",
+        "quality": "meaningful"
+      },
+      {
+        "word": "反対",
+        "count": 43225,
+        "cat": "social",
         "trend": "down",
         "rank": 3,
-        "originalEng": "months",
-        "quality": "meaningful"
+        "originalEng": "against",
+        "quality": "ambiguous"
       },
       {
-        "word": "キューバ",
-        "count": 38165,
-        "cat": "econ",
-        "trend": "down",
+        "word": "ルラ",
+        "count": 38806,
+        "cat": "tech",
+        "trend": "up",
         "rank": 4,
-        "originalEng": "cuba",
+        "originalEng": "lula",
         "quality": "meaningful"
       },
       {
-        "word": "熱",
-        "count": 34948,
-        "cat": "geo",
+        "word": "最後",
+        "count": 34852,
+        "cat": "tech",
         "trend": "up",
         "rank": 5,
-        "originalEng": "heat",
-        "quality": "meaningful"
-      },
-      {
-        "word": "チョウ",
-        "count": 30366,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 6,
-        "originalEng": "chow",
-        "quality": "meaningful"
-      },
-      {
-        "word": "家族",
-        "count": 26895,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 7,
-        "originalEng": "family",
-        "quality": "meaningful"
-      },
-      {
-        "word": "モラエス",
-        "count": 22826,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 8,
-        "originalEng": "moraes",
-        "quality": "meaningful"
-      },
-      {
-        "word": "reduces",
-        "count": 19500,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 9,
-        "originalEng": "reduces",
-        "quality": "meaningful"
-      },
-      {
-        "word": "減少しますポイント",
-        "count": 14563,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 10,
-        "originalEng": "points",
-        "quality": "meaningful"
-      },
-      {
-        "word": "妻",
-        "count": 11855,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 11,
-        "originalEng": "wife",
-        "quality": "meaningful"
-      },
-      {
-        "word": "コリント人",
-        "count": 7324,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 12,
-        "originalEng": "corinthians",
-        "quality": "meaningful"
-      },
-      {
-        "word": "百万",
-        "count": 3197,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 13,
-        "originalEng": "million",
+        "originalEng": "last",
         "quality": "meaningful"
       },
       {
         "word": "ムポックス",
-        "count": -1553,
+        "count": 30575,
         "cat": "geo",
         "trend": "up",
-        "rank": 14,
+        "rank": 6,
         "originalEng": "mpox",
         "quality": "meaningful"
       },
       {
-        "word": "確認されました",
-        "count": -4154,
+        "word": "ブラジル",
+        "count": 26455,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 7,
+        "originalEng": "brazil",
+        "quality": "meaningful"
+      },
+      {
+        "word": "キューバ",
+        "count": 22206,
         "cat": "econ",
         "trend": "down",
+        "rank": 8,
+        "originalEng": "cuba",
+        "quality": "meaningful"
+      },
+      {
+        "word": "始まります",
+        "count": 18071,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 9,
+        "originalEng": "begins",
+        "quality": "meaningful"
+      },
+      {
+        "word": "熱",
+        "count": 15506,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 10,
+        "originalEng": "heat",
+        "quality": "meaningful"
+      },
+      {
+        "word": "chooses",
+        "count": 10885,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 11,
+        "originalEng": "chooses",
+        "quality": "meaningful"
+      },
+      {
+        "word": "を選択しますサントス",
+        "count": 7986,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 12,
+        "originalEng": "santos",
+        "quality": "meaningful"
+      },
+      {
+        "word": "変化",
+        "count": 3056,
+        "cat": "social",
+        "trend": "down",
+        "rank": 13,
+        "originalEng": "changes",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "リンゴ",
+        "count": -1070,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 14,
+        "originalEng": "apple",
+        "quality": "meaningful"
+      },
+      {
+        "word": "リリース",
+        "count": -4446,
+        "cat": "geo",
+        "trend": "up",
         "rank": 15,
-        "originalEng": "confirmed",
+        "originalEng": "releases",
+        "quality": "meaningful"
+      },
+      {
+        "word": "娘",
+        "count": -8728,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 16,
+        "originalEng": "daughter",
         "quality": "meaningful"
       },
       {
         "word": "ケース",
-        "count": -8077,
+        "count": -13132,
         "cat": "social",
         "trend": "down",
-        "rank": 16,
+        "rank": 17,
         "originalEng": "cases",
         "quality": "meaningful"
       },
       {
-        "word": "calculates",
-        "count": -13325,
-        "cat": "social",
-        "trend": "down",
-        "rank": 17,
-        "originalEng": "calculates",
-        "quality": "meaningful"
-      },
-      {
-        "word": "を計算しますリスク",
-        "count": -16411,
-        "cat": "geo",
+        "word": "正当化",
+        "count": -17137,
+        "cat": "tech",
         "trend": "up",
         "rank": 18,
-        "originalEng": "risks",
+        "originalEng": "justification",
         "quality": "meaningful"
       },
       {
-        "word": "制裁",
-        "count": -20260,
-        "cat": "geo",
+        "word": "攻撃します",
+        "count": -21213,
+        "cat": "tech",
         "trend": "up",
         "rank": 19,
-        "originalEng": "sanctions",
+        "originalEng": "attacking",
         "quality": "meaningful"
       },
       {
-        "word": "試してみます",
-        "count": -24384,
+        "word": "らしい",
+        "count": -24764,
         "cat": "econ",
         "trend": "down",
         "rank": 20,
-        "originalEng": "trying",
-        "quality": "meaningful"
+        "originalEng": "seems",
+        "quality": "ambiguous"
       },
       {
-        "word": "動員する",
-        "count": -29469,
-        "cat": "social",
-        "trend": "down",
+        "word": "フィクション",
+        "count": -28814,
+        "cat": "geo",
+        "trend": "up",
         "rank": 21,
-        "originalEng": "mobilize",
+        "originalEng": "fiction",
         "quality": "meaningful"
       },
       {
-        "word": "人道的",
-        "count": -32979,
+        "word": "プロセス",
+        "count": -33199,
         "cat": "econ",
         "trend": "down",
         "rank": 22,
-        "originalEng": "humanitarian",
+        "originalEng": "process",
         "quality": "meaningful"
       },
       {
-        "word": "援助",
-        "count": -37630,
-        "cat": "geo",
-        "trend": "up",
+        "word": "activate",
+        "count": -37385,
+        "cat": "econ",
+        "trend": "down",
         "rank": 23,
-        "originalEng": "aid",
+        "originalEng": "activate",
         "quality": "meaningful"
       },
       {
-        "word": "amid",
-        "count": -40225,
-        "cat": "social",
+        "word": "をアクティブにする互恵性",
+        "count": -40411,
+        "cat": "econ",
         "trend": "down",
         "rank": 24,
-        "originalEng": "amid",
+        "originalEng": "reciprocity",
         "quality": "meaningful"
       },
       {
-        "word": "の中で極端な",
-        "count": -44398,
-        "cat": "geo",
+        "word": "法",
+        "count": -45649,
+        "cat": "tech",
         "trend": "up",
         "rank": 25,
-        "originalEng": "extreme",
+        "originalEng": "law",
         "quality": "meaningful"
       },
       {
-        "word": "ライト",
-        "count": -48805,
+        "word": "光",
+        "count": -48463,
         "cat": "tech",
         "trend": "up",
         "rank": 26,
@@ -2178,39 +2455,39 @@
         "quality": "ambiguous"
       },
       {
-        "word": "顧客",
-        "count": -53284,
-        "cat": "econ",
-        "trend": "down",
+        "word": "認める",
+        "count": -53672,
+        "cat": "tech",
+        "trend": "up",
         "rank": 27,
-        "originalEng": "customers",
+        "originalEng": "admits",
         "quality": "meaningful"
       },
       {
-        "word": "電気",
-        "count": -57731,
+        "word": "準備します",
+        "count": -57444,
         "cat": "econ",
         "trend": "down",
         "rank": 28,
-        "originalEng": "electricity",
+        "originalEng": "prepare",
         "quality": "meaningful"
       },
       {
-        "word": "リオ",
-        "count": -61064,
-        "cat": "geo",
+        "word": "ネットワーク",
+        "count": -60213,
+        "cat": "tech",
         "trend": "up",
         "rank": 29,
-        "originalEng": "rio",
+        "originalEng": "network",
         "quality": "meaningful"
       },
       {
-        "word": "コパパバナ",
-        "count": -65768,
-        "cat": "social",
-        "trend": "down",
+        "word": "極端な",
+        "count": -65538,
+        "cat": "geo",
+        "trend": "up",
         "rank": 30,
-        "originalEng": "copacabana",
+        "originalEng": "extreme",
         "quality": "meaningful"
       }
     ]
@@ -2221,273 +2498,273 @@
     "score": 58,
     "trends": [
       {
-        "word": "カナダ",
-        "count": 50847,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 1,
-        "originalEng": "canada",
-        "quality": "meaningful"
-      },
-      {
         "word": "キューバ",
-        "count": 46563,
+        "count": 51551,
         "cat": "econ",
         "trend": "down",
-        "rank": 2,
+        "rank": 1,
         "originalEng": "cuba",
         "quality": "meaningful"
       },
       {
-        "word": "トランプ",
-        "count": 43573,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 3,
-        "originalEng": "trump",
+        "word": "カナダ人",
+        "count": 46784,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 2,
+        "originalEng": "canadian",
         "quality": "meaningful"
       },
       {
-        "word": "旅行",
-        "count": 39282,
+        "word": "雪",
+        "count": 42262,
+        "cat": "social",
+        "trend": "down",
+        "rank": 3,
+        "originalEng": "snow",
+        "quality": "meaningful"
+      },
+      {
+        "word": "カナダ",
+        "count": 38069,
         "cat": "tech",
         "trend": "up",
         "rank": 4,
-        "originalEng": "travel",
+        "originalEng": "canada",
         "quality": "meaningful"
       },
       {
-        "word": "混乱",
-        "count": 35032,
-        "cat": "geo",
-        "trend": "up",
+        "word": "メキシコ",
+        "count": 35683,
+        "cat": "social",
+        "trend": "down",
         "rank": 5,
-        "originalEng": "disruptions",
+        "originalEng": "mexico",
         "quality": "meaningful"
       },
       {
-        "word": "最大",
-        "count": 30296,
+        "word": "嵐",
+        "count": 31135,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 6,
+        "originalEng": "storm",
+        "quality": "meaningful"
+      },
+      {
+        "word": "キム",
+        "count": 27162,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 7,
+        "originalEng": "power",
+        "quality": "meaningful"
+      },
+      {
+        "word": "オタワ",
+        "count": 23256,
         "cat": "geo",
         "trend": "up",
-        "rank": 6,
-        "originalEng": "max",
+        "rank": 8,
+        "originalEng": "ottawa",
+        "quality": "meaningful"
+      },
+      {
+        "word": "警察",
+        "count": 19221,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 9,
+        "originalEng": "police",
         "quality": "meaningful"
       },
       {
         "word": "チョウ",
-        "count": 27368,
+        "count": 14211,
         "cat": "econ",
         "trend": "down",
-        "rank": 7,
+        "rank": 10,
         "originalEng": "chow",
         "quality": "meaningful"
       },
       {
-        "word": "パート",
-        "count": 22051,
+        "word": "冬",
+        "count": 10724,
         "cat": "social",
         "trend": "down",
-        "rank": 8,
-        "originalEng": "part",
-        "quality": "ambiguous"
+        "rank": 11,
+        "originalEng": "winter",
+        "quality": "meaningful"
+      },
+      {
+        "word": "チーフ",
+        "count": 6644,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 12,
+        "originalEng": "chief",
+        "quality": "meaningful"
+      },
+      {
+        "word": "GTA",
+        "count": 3639,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 13,
+        "originalEng": "gta",
+        "quality": "meaningful"
+      },
+      {
+        "word": "戻る",
+        "count": -1258,
+        "cat": "social",
+        "trend": "down",
+        "rank": 14,
+        "originalEng": "back",
+        "quality": "meaningful"
+      },
+      {
+        "word": "研究",
+        "count": -5092,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 15,
+        "originalEng": "research",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ブラジル",
+        "count": -8321,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 16,
+        "originalEng": "brazil",
+        "quality": "meaningful"
+      },
+      {
+        "word": "問題",
+        "count": -12856,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 17,
+        "originalEng": "issue",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ジョイント",
+        "count": -16748,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 18,
+        "originalEng": "joint",
+        "quality": "meaningful"
+      },
+      {
+        "word": "非難",
+        "count": -21179,
+        "cat": "social",
+        "trend": "down",
+        "rank": 19,
+        "originalEng": "condemnation",
+        "quality": "meaningful"
       },
       {
         "word": "攻撃",
-        "count": 19402,
+        "count": -24757,
         "cat": "geo",
         "trend": "up",
-        "rank": 9,
+        "rank": 20,
         "originalEng": "attack",
         "quality": "meaningful"
       },
       {
-        "word": "コロナウイルス",
-        "count": 15424,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 10,
-        "originalEng": "covid",
-        "quality": "meaningful"
-      },
-      {
-        "word": "顔",
-        "count": 10013,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 11,
-        "originalEng": "faces",
-        "quality": "meaningful"
-      },
-      {
-        "word": "圧力",
-        "count": 6496,
-        "cat": "social",
-        "trend": "down",
-        "rank": 12,
-        "originalEng": "pressure",
-        "quality": "meaningful"
-      },
-      {
-        "word": "provide",
-        "count": 2869,
-        "cat": "social",
-        "trend": "down",
-        "rank": 13,
-        "originalEng": "provide",
-        "quality": "meaningful"
-      },
-      {
-        "word": "を提供します証拠",
-        "count": -732,
-        "cat": "social",
-        "trend": "down",
-        "rank": 14,
-        "originalEng": "evidence",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ポーズをとった",
-        "count": -5706,
-        "cat": "social",
-        "trend": "down",
-        "rank": 15,
-        "originalEng": "posed",
-        "quality": "meaningful"
-      },
-      {
-        "word": "十分です",
-        "count": -9373,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 16,
-        "originalEng": "enough",
-        "quality": "meaningful"
-      },
-      {
-        "word": "脅威",
-        "count": -13985,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 17,
-        "originalEng": "threat",
-        "quality": "meaningful"
-      },
-      {
-        "word": "正当化する",
-        "count": -17642,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 18,
-        "originalEng": "justify",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ストライク",
-        "count": -20777,
-        "cat": "social",
-        "trend": "down",
-        "rank": 19,
-        "originalEng": "strikes",
-        "quality": "meaningful"
-      },
-      {
-        "word": "更新します",
-        "count": -25171,
-        "cat": "social",
-        "trend": "down",
-        "rank": 20,
-        "originalEng": "update",
-        "quality": "meaningful"
-      },
-      {
-        "word": "父",
-        "count": -28634,
+        "word": "ケベック州",
+        "count": -28457,
         "cat": "geo",
         "trend": "up",
         "rank": 21,
-        "originalEng": "father",
+        "originalEng": "quebecs",
         "quality": "meaningful"
       },
       {
-        "word": "幼児",
-        "count": -32989,
-        "cat": "tech",
+        "word": "大きい",
+        "count": -32939,
+        "cat": "geo",
         "trend": "up",
         "rank": 22,
-        "originalEng": "toddler",
+        "originalEng": "big",
         "quality": "meaningful"
       },
       {
-        "word": "殺されました",
-        "count": -37681,
-        "cat": "social",
+        "word": "季節",
+        "count": -36440,
+        "cat": "econ",
         "trend": "down",
         "rank": 23,
-        "originalEng": "killed",
+        "originalEng": "season",
         "quality": "meaningful"
       },
       {
-        "word": "打たれた",
-        "count": -40258,
-        "cat": "geo",
+        "word": "原因",
+        "count": -41425,
+        "cat": "tech",
         "trend": "up",
         "rank": 24,
-        "originalEng": "struck",
+        "originalEng": "causes",
         "quality": "meaningful"
       },
       {
-        "word": "車両",
-        "count": -44762,
-        "cat": "geo",
+        "word": "停電",
+        "count": -44083,
+        "cat": "tech",
         "trend": "up",
         "rank": 25,
-        "originalEng": "vehicle",
+        "originalEng": "outages",
         "quality": "meaningful"
       },
       {
-        "word": "スノードン",
-        "count": -49993,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 26,
-        "originalEng": "snowdon",
-        "quality": "meaningful"
-      },
-      {
-        "word": "公園",
-        "count": -53348,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 27,
-        "originalEng": "park",
-        "quality": "meaningful"
-      },
-      {
-        "word": "入国管理",
-        "count": -57493,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 28,
-        "originalEng": "immigration",
-        "quality": "meaningful"
-      },
-      {
-        "word": "サージ",
-        "count": -61018,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 29,
-        "originalEng": "surge",
-        "quality": "meaningful"
-      },
-      {
-        "word": "来る",
-        "count": -65160,
+        "word": "交通状況",
+        "count": -49522,
         "cat": "social",
         "trend": "down",
+        "rank": 26,
+        "originalEng": "traffic",
+        "quality": "meaningful"
+      },
+      {
+        "word": "混乱",
+        "count": -53739,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 27,
+        "originalEng": "disruptions",
+        "quality": "meaningful"
+      },
+      {
+        "word": "容疑者",
+        "count": -57090,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 28,
+        "originalEng": "suspect",
+        "quality": "meaningful"
+      },
+      {
+        "word": "監護権",
+        "count": -61661,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 29,
+        "originalEng": "custody",
+        "quality": "meaningful"
+      },
+      {
+        "word": "看護師",
+        "count": -64429,
+        "cat": "econ",
+        "trend": "down",
         "rank": 30,
-        "originalEng": "coming",
+        "originalEng": "nurse",
         "quality": "meaningful"
       }
     ]
@@ -2498,273 +2775,273 @@
     "score": 80,
     "trends": [
       {
-        "word": "ロシア語",
-        "count": 50786,
-        "cat": "social",
+        "word": "キューバ",
+        "count": 51147,
+        "cat": "econ",
         "trend": "down",
         "rank": 1,
-        "originalEng": "russian",
-        "quality": "meaningful"
-      },
-      {
-        "word": "1月",
-        "count": 47857,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 2,
-        "originalEng": "january",
-        "quality": "meaningful"
-      },
-      {
-        "word": "発表されました",
-        "count": 42732,
-        "cat": "social",
-        "trend": "down",
-        "rank": 3,
-        "originalEng": "announced",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ウクライナ",
-        "count": 39833,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 4,
-        "originalEng": "ukraine",
-        "quality": "meaningful"
-      },
-      {
-        "word": "12月",
-        "count": 34345,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 5,
-        "originalEng": "december",
-        "quality": "meaningful"
-      },
-      {
-        "word": "拘留された",
-        "count": 31178,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 6,
-        "originalEng": "detained",
-        "quality": "meaningful"
-      },
-      {
-        "word": "キューバ",
-        "count": 26460,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 7,
         "originalEng": "cuba",
         "quality": "meaningful"
       },
       {
-        "word": "プーチン",
-        "count": 22366,
+        "word": "ロシア語",
+        "count": 46673,
+        "cat": "social",
+        "trend": "down",
+        "rank": 2,
+        "originalEng": "russian",
+        "quality": "meaningful"
+      },
+      {
+        "word": "偶数",
+        "count": 43644,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 3,
+        "originalEng": "even",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ロシア",
+        "count": 38582,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 4,
+        "originalEng": "russia",
+        "quality": "meaningful"
+      },
+      {
+        "word": "トランプ",
+        "count": 34360,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 5,
+        "originalEng": "trump",
+        "quality": "meaningful"
+      },
+      {
+        "word": "フェデレーション",
+        "count": 31789,
+        "cat": "social",
+        "trend": "down",
+        "rank": 6,
+        "originalEng": "federation",
+        "quality": "meaningful"
+      },
+      {
+        "word": "ウクライナ",
+        "count": 26936,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 7,
+        "originalEng": "ukraine",
+        "quality": "meaningful"
+      },
+      {
+        "word": "着陸",
+        "count": 23914,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 8,
+        "originalEng": "landing",
+        "quality": "meaningful"
+      },
+      {
+        "word": "パーティー",
+        "count": 18655,
+        "cat": "social",
+        "trend": "down",
+        "rank": 9,
+        "originalEng": "china",
+        "quality": "meaningful"
+      },
+      {
+        "word": "見つかりました",
+        "count": 14593,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 10,
+        "originalEng": "found",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "until",
+        "count": 11758,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 11,
+        "originalEng": "until",
+        "quality": "meaningful"
+      },
+      {
+        "word": "まで変更されました",
+        "count": 7924,
         "cat": "geo",
         "trend": "up",
-        "rank": 8,
+        "rank": 12,
+        "originalEng": "changed",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "GTA",
+        "count": 3306,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 13,
+        "originalEng": "gta",
+        "quality": "meaningful"
+      },
+      {
+        "word": "老化",
+        "count": -138,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 14,
+        "originalEng": "aging",
+        "quality": "meaningful"
+      },
+      {
+        "word": "プーチン",
+        "count": -4324,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 15,
         "originalEng": "putin",
         "quality": "meaningful"
       },
       {
-        "word": "名前付き",
-        "count": 18078,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 9,
-        "originalEng": "named",
-        "quality": "meaningful"
-      },
-      {
-        "word": "億",
-        "count": 15282,
+        "word": "会話",
+        "count": -9305,
         "cat": "social",
-        "trend": "down",
-        "rank": 10,
-        "originalEng": "billion",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ルーブル",
-        "count": 10154,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 11,
-        "originalEng": "rubles",
-        "quality": "meaningful"
-      },
-      {
-        "word": "価格",
-        "count": 6204,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 12,
-        "originalEng": "prices",
-        "quality": "meaningful"
-      },
-      {
-        "word": "リリースされました",
-        "count": 2453,
-        "cat": "social",
-        "trend": "down",
-        "rank": 13,
-        "originalEng": "released",
-        "quality": "meaningful"
-      },
-      {
-        "word": "シリーズ",
-        "count": -974,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 14,
-        "originalEng": "series",
-        "quality": "meaningful"
-      },
-      {
-        "word": "記録",
-        "count": -4133,
-        "cat": "social",
-        "trend": "down",
-        "rank": 15,
-        "originalEng": "record",
-        "quality": "meaningful"
-      },
-      {
-        "word": "ホボ",
-        "count": -9562,
-        "cat": "econ",
         "trend": "down",
         "rank": 16,
-        "originalEng": "hbo",
+        "originalEng": "conversation",
         "quality": "meaningful"
       },
       {
-        "word": "科学者",
-        "count": -13236,
-        "cat": "social",
-        "trend": "down",
-        "rank": 17,
-        "originalEng": "scientists",
-        "quality": "meaningful"
-      },
-      {
-        "word": "読む",
-        "count": -17282,
-        "cat": "tech",
+        "word": "頭",
+        "count": -13963,
+        "cat": "geo",
         "trend": "up",
-        "rank": 18,
-        "originalEng": "read",
+        "rank": 17,
+        "originalEng": "head",
         "quality": "meaningful"
       },
       {
-        "word": "分",
-        "count": -20924,
-        "cat": "social",
+        "word": "与えました",
+        "count": -17857,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 18,
+        "originalEng": "gave",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "基本的な",
+        "count": -21579,
+        "cat": "econ",
         "trend": "down",
         "rank": 19,
-        "originalEng": "minutes",
+        "originalEng": "fundamental",
         "quality": "meaningful"
       },
       {
-        "word": "撮影されました",
-        "count": -25493,
-        "cat": "social",
-        "trend": "down",
+        "word": "評価",
+        "count": -24783,
+        "cat": "tech",
+        "trend": "up",
         "rank": 20,
-        "originalEng": "taken",
+        "originalEng": "assessment",
         "quality": "meaningful"
       },
       {
-        "word": "弁護",
-        "count": -29594,
+        "word": "力強い",
+        "count": -28327,
         "cat": "tech",
         "trend": "up",
         "rank": 21,
-        "originalEng": "exdeputy",
+        "originalEng": "forceful",
         "quality": "meaningful"
       },
       {
-        "word": "大臣",
-        "count": -32812,
-        "cat": "social",
-        "trend": "down",
+        "word": "かかりますアクション",
+        "count": -32855,
+        "cat": "tech",
+        "trend": "up",
         "rank": 22,
-        "originalEng": "minister",
+        "originalEng": "action",
         "quality": "meaningful"
       },
       {
-        "word": "防御",
-        "count": -37110,
-        "cat": "geo",
+        "word": "歓迎します",
+        "count": -37951,
+        "cat": "tech",
         "trend": "up",
         "rank": 23,
-        "originalEng": "defense",
+        "originalEng": "welcomed",
+        "quality": "meaningful"
+      },
+      {
+        "word": "同意",
+        "count": -41570,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 24,
+        "originalEng": "agreement",
+        "quality": "meaningful"
+      },
+      {
+        "word": "交換",
+        "count": -44452,
+        "cat": "social",
+        "trend": "down",
+        "rank": 25,
+        "originalEng": "exchange",
+        "quality": "meaningful"
+      },
+      {
+        "word": "囚人",
+        "count": -48564,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 26,
+        "originalEng": "prisoners",
+        "quality": "meaningful"
+      },
+      {
+        "word": "によると",
+        "count": -52435,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 27,
+        "originalEng": "according",
+        "quality": "ambiguous"
+      },
+      {
+        "word": "式",
+        "count": -56842,
+        "cat": "tech",
+        "trend": "up",
+        "rank": 28,
+        "originalEng": "formula",
         "quality": "meaningful"
       },
       {
         "word": "ティムール",
-        "count": -40982,
+        "count": -61490,
         "cat": "econ",
         "trend": "down",
-        "rank": 24,
+        "rank": 29,
         "originalEng": "timur",
         "quality": "meaningful"
       },
       {
         "word": "イワノフ",
-        "count": -44198,
+        "count": -65858,
         "cat": "social",
-        "trend": "down",
-        "rank": 25,
-        "originalEng": "ivanov",
-        "quality": "meaningful"
-      },
-      {
-        "word": "メディンスキー",
-        "count": -48399,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 26,
-        "originalEng": "medinsky",
-        "quality": "meaningful"
-      },
-      {
-        "word": "囚人",
-        "count": -53470,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 27,
-        "originalEng": "prisoner",
-        "quality": "meaningful"
-      },
-      {
-        "word": "交換",
-        "count": -57976,
-        "cat": "social",
-        "trend": "down",
-        "rank": 28,
-        "originalEng": "exchange",
-        "quality": "meaningful"
-      },
-      {
-        "word": "連邦",
-        "count": -61763,
-        "cat": "social",
-        "trend": "down",
-        "rank": 29,
-        "originalEng": "federation",
-        "quality": "meaningful"
-      },
-      {
-        "word": "社長",
-        "count": -64806,
-        "cat": "econ",
         "trend": "down",
         "rank": 30,
-        "originalEng": "ceo",
+        "originalEng": "ivanov",
         "quality": "meaningful"
       }
     ]
@@ -2775,274 +3052,274 @@
     "score": 85,
     "trends": [
       {
-        "word": "プロパティ",
-        "count": 50299,
-        "cat": "social",
-        "trend": "down",
-        "rank": 1,
-        "originalEng": "property",
-        "quality": "meaningful"
-      },
-      {
         "word": "トランプ",
-        "count": 46080,
+        "count": 50279,
         "cat": "tech",
         "trend": "up",
-        "rank": 2,
+        "rank": 1,
         "originalEng": "trump",
         "quality": "meaningful"
       },
       {
-        "word": "手配",
-        "count": 42535,
-        "cat": "social",
-        "trend": "down",
-        "rank": 3,
-        "originalEng": "arrangements",
-        "quality": "meaningful"
-      },
-      {
-        "word": "サービス",
-        "count": 38335,
-        "cat": "tech",
+        "word": "予想される",
+        "count": 47689,
+        "cat": "geo",
         "trend": "up",
-        "rank": 4,
-        "originalEng": "services",
-        "quality": "meaningful"
+        "rank": 2,
+        "originalEng": "expected",
+        "quality": "ambiguous"
       },
       {
-        "word": "予報",
-        "count": 35416,
-        "cat": "social",
-        "trend": "down",
-        "rank": 5,
-        "originalEng": "forecast",
-        "quality": "meaningful"
-      },
-      {
-        "word": "上昇",
-        "count": 30436,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 6,
-        "originalEng": "rise",
-        "quality": "meaningful"
-      },
-      {
-        "word": "解決します",
-        "count": 27909,
-        "cat": "social",
-        "trend": "down",
-        "rank": 7,
-        "originalEng": "solve",
+        "word": "月",
+        "count": 42205,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 3,
+        "originalEng": "month",
         "quality": "meaningful"
       },
       {
         "word": "停止",
-        "count": 22347,
+        "count": 38891,
         "cat": "tech",
         "trend": "up",
-        "rank": 8,
+        "rank": 4,
         "originalEng": "stop",
         "quality": "ambiguous"
       },
       {
-        "word": "calls",
-        "count": 19532,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 9,
-        "originalEng": "calls",
-        "quality": "ambiguous"
-      },
-      {
-        "word": "を呼び出しますドローン",
-        "count": 15629,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 10,
-        "originalEng": "drones",
+        "word": "台湾",
+        "count": 35014,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 5,
+        "originalEng": "taiwan",
         "quality": "meaningful"
       },
       {
-        "word": "武器",
-        "count": 11569,
+        "word": "パーティー",
+        "count": 31102,
         "cat": "social",
         "trend": "down",
-        "rank": 11,
-        "originalEng": "weapons",
+        "rank": 6,
+        "originalEng": "china",
         "quality": "meaningful"
       },
       {
-        "word": "キューバ",
-        "count": 6350,
+        "word": "ガンダム",
+        "count": 27659,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 7,
+        "originalEng": "gundam",
+        "quality": "meaningful"
+      },
+      {
+        "word": "価格",
+        "count": 23497,
         "cat": "econ",
         "trend": "down",
-        "rank": 12,
-        "originalEng": "cuba",
+        "rank": 8,
+        "originalEng": "price",
         "quality": "meaningful"
       },
       {
-        "word": "脅威",
-        "count": 3947,
+        "word": "情報",
+        "count": 18075,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 9,
+        "originalEng": "information",
+        "quality": "meaningful"
+      },
+      {
+        "word": "難しい",
+        "count": 14856,
         "cat": "tech",
         "trend": "up",
-        "rank": 13,
-        "originalEng": "threat",
+        "rank": 10,
+        "originalEng": "difficult",
         "quality": "meaningful"
       },
       {
-        "word": "アナリスト",
-        "count": -1570,
+        "word": "モデル",
+        "count": 11090,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 11,
+        "originalEng": "model",
+        "quality": "meaningful"
+      },
+      {
+        "word": "フロンビ",
+        "count": 6919,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 12,
+        "originalEng": "furongbi",
+        "quality": "meaningful"
+      },
+      {
+        "word": "村",
+        "count": 2101,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 13,
+        "originalEng": "village",
+        "quality": "meaningful"
+      },
+      {
+        "word": "土地",
+        "count": -1473,
         "cat": "social",
         "trend": "down",
         "rank": 14,
-        "originalEng": "analysts",
+        "originalEng": "land",
         "quality": "meaningful"
-      },
-      {
-        "word": "保存",
-        "count": -5143,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 15,
-        "originalEng": "save",
-        "quality": "meaningful"
-      },
-      {
-        "word": "分",
-        "count": -9578,
-        "cat": "social",
-        "trend": "down",
-        "rank": 16,
-        "originalEng": "minutes",
-        "quality": "meaningful"
-      },
-      {
-        "word": "オリンピック",
-        "count": -13743,
-        "cat": "social",
-        "trend": "down",
-        "rank": 17,
-        "originalEng": "olympic",
-        "quality": "meaningful"
-      },
-      {
-        "word": "駅",
-        "count": -17488,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 18,
-        "originalEng": "station",
-        "quality": "meaningful"
-      },
-      {
-        "word": "迂回路",
-        "count": -21482,
-        "cat": "social",
-        "trend": "down",
-        "rank": 19,
-        "originalEng": "detour",
-        "quality": "meaningful"
-      },
-      {
-        "word": "タイ",
-        "count": -24836,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 20,
-        "originalEng": "tai",
-        "quality": "meaningful"
-      },
-      {
-        "word": "コック",
-        "count": -29155,
-        "cat": "social",
-        "trend": "down",
-        "rank": 21,
-        "originalEng": "kok",
-        "quality": "meaningful"
-      },
-      {
-        "word": "つい",
-        "count": -33401,
-        "cat": "social",
-        "trend": "down",
-        "rank": 22,
-        "originalEng": "tsui",
-        "quality": "meaningful"
-      },
-      {
-        "word": "サー",
-        "count": -36798,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 23,
-        "originalEng": "sar",
-        "quality": "meaningful"
-      },
-      {
-        "word": "政府",
-        "count": -41505,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 24,
-        "originalEng": "government",
-        "quality": "meaningful"
-      },
-      {
-        "word": "祭り",
-        "count": -44896,
-        "cat": "geo",
-        "trend": "up",
-        "rank": 25,
-        "originalEng": "festival",
-        "quality": "meaningful"
-      },
-      {
-        "word": "部門を越えて",
-        "count": -48216,
-        "cat": "tech",
-        "trend": "up",
-        "rank": 26,
-        "originalEng": "crossdepartment",
-        "quality": "meaningful"
-      },
-      {
-        "word": "働いています",
-        "count": -52922,
-        "cat": "econ",
-        "trend": "down",
-        "rank": 27,
-        "originalEng": "working",
-        "quality": "ambiguous"
       },
       {
         "word": "グループ",
-        "count": -57466,
+        "count": -5148,
         "cat": "social",
         "trend": "down",
-        "rank": 28,
+        "rank": 15,
         "originalEng": "group",
         "quality": "meaningful"
       },
       {
-        "word": "リリース",
-        "count": -61695,
+        "word": "温度",
+        "count": -8292,
         "cat": "geo",
         "trend": "up",
-        "rank": 29,
-        "originalEng": "releases",
+        "rank": 16,
+        "originalEng": "temperature",
         "quality": "meaningful"
       },
       {
-        "word": "最新",
-        "count": -64632,
+        "word": "上昇",
+        "count": -12530,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 17,
+        "originalEng": "rise",
+        "quality": "meaningful"
+      },
+      {
+        "word": "西",
+        "count": -17950,
+        "cat": "social",
+        "trend": "down",
+        "rank": 18,
+        "originalEng": "west",
+        "quality": "meaningful"
+      },
+      {
+        "word": "九龍",
+        "count": -21703,
+        "cat": "social",
+        "trend": "down",
+        "rank": 19,
+        "originalEng": "kowloon",
+        "quality": "meaningful"
+      },
+      {
+        "word": "つい",
+        "count": -25358,
+        "cat": "social",
+        "trend": "down",
+        "rank": 20,
+        "originalEng": "tsui",
+        "quality": "meaningful"
+      },
+      {
+        "word": "add",
+        "count": -28515,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 21,
+        "originalEng": "add",
+        "quality": "meaningful"
+      },
+      {
+        "word": "を追加します緊急",
+        "count": -33148,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 22,
+        "originalEng": "emergency",
+        "quality": "meaningful"
+      },
+      {
+        "word": "落とした",
+        "count": -37979,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 23,
+        "originalEng": "dropped",
+        "quality": "meaningful"
+      },
+      {
+        "word": "直接",
+        "count": -40723,
+        "cat": "social",
+        "trend": "down",
+        "rank": 24,
+        "originalEng": "direct",
+        "quality": "meaningful"
+      },
+      {
+        "word": "高速",
+        "count": -45478,
+        "cat": "social",
+        "trend": "down",
+        "rank": 25,
+        "originalEng": "highspeed",
+        "quality": "meaningful"
+      },
+      {
+        "word": "旅",
+        "count": -48423,
+        "cat": "geo",
+        "trend": "up",
+        "rank": 26,
+        "originalEng": "journey",
+        "quality": "meaningful"
+      },
+      {
+        "word": "乗客",
+        "count": -53028,
+        "cat": "econ",
+        "trend": "down",
+        "rank": 27,
+        "originalEng": "passengers",
+        "quality": "meaningful"
+      },
+      {
+        "word": "次へ",
+        "count": -56171,
+        "cat": "social",
+        "trend": "down",
+        "rank": 28,
+        "originalEng": "next",
+        "quality": "meaningful"
+      },
+      {
+        "word": "時間",
+        "count": -61202,
+        "cat": "social",
+        "trend": "down",
+        "rank": 29,
+        "originalEng": "hours",
+        "quality": "meaningful"
+      },
+      {
+        "word": "正式",
+        "count": -64277,
         "cat": "econ",
         "trend": "down",
         "rank": 30,
-        "originalEng": "latest",
-        "quality": "ambiguous"
+        "originalEng": "official",
+        "quality": "meaningful"
       }
     ]
   }
